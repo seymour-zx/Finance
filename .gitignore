@@ -1,0 +1,17 @@
+# miniworld · .gitignore（身份/治理文件全部进 git，仅忽略产物与备份）
+
+# Python 构建产物：字节码可反编译暴露源码，不进 git
+__pycache__/
+*.pyc
+
+# 回档备份：本地可回档即可，不进 git（含 MANIFEST.txt，整体忽略）
+.workbuddy/backups/
+
+# 临时校验/调试脚本
+*.verify.tmp.py
+
+# 注意：以下文件【必须进 git】（跨设备同步，GitHub Pages 不发布点目录 → 不公开）：
+#   - 身份文件：BOOTSTRAP.md / IDENTITY.md / SOUL.md / USER.md（创世神存在凭证）
+#   - 治理文件：.workbuddy/宪法.md、.workbuddy/contracts/、.workbuddy/memory/、
+#     .workbuddy/overviews/、.workbuddy/skills/
+# 不要在本文件忽略它们。
