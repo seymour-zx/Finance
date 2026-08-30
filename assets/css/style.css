@@ -920,3 +920,51 @@ input, textarea, select { font-family: inherit; }
 [data-theme="dark"] .breadcrumb__item { color: var(--text-sub); }
 [data-theme="dark"] .breadcrumb__item::after { color: var(--gold); }
 [data-theme="dark"] .breadcrumb__item--current { color: var(--red); }
+
+/* ═══ miniworld 新增（第 8 步）═══ */
+
+/* 首次访问独立第三方声明条（D-18，借鉴旧世界 official-banner 底部固定） */
+.official-banner {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 200;
+  background: var(--red-deep, #7a1418); color: #fff;
+  padding: 10px 48px 10px 16px; text-align: center;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, .25);
+}
+.official-banner[hidden] { display: none; }
+.official-banner__text { margin: 0; font-size: 13px; line-height: 1.5; letter-spacing: .02em; }
+.official-banner__close {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  background: transparent; border: none; color: #fff; font-size: 22px; line-height: 1;
+  cursor: pointer; padding: 2px 8px;
+}
+.official-banner__close:hover { opacity: .8; }
+
+/* 随机漫步条（分类容器内 sticky，做-5） */
+.random-bar {
+  display: flex; align-items: center; gap: 8px;
+  padding: 4px 12px; font-size: 14px; color: var(--text);
+  background: var(--bg-warm, #fff8f2);
+}
+.random-bar[hidden] { display: none; }
+.random-bar span { margin-right: auto; }
+.random-btn {
+  border: 1px solid var(--gold); background: var(--red); color: #fff;
+  padding: 3px 14px; border-radius: 999px; cursor: pointer; font-size: 13px;
+}
+.random-btn--ghost { background: transparent; color: var(--text-sub); }
+
+/* 广告卡标识（is_ad，D-15） */
+.card--ad { position: relative; }
+.card__ad-label {
+  position: absolute; top: 4px; right: 4px; z-index: 2;
+  background: var(--gold, #d9b978); color: #fff; font-size: 10px;
+  padding: 1px 6px; border-radius: 3px; letter-spacing: .05em;
+}
+
+/* 无链接卡空行占位（与旧世界一致，不加提示文字——造物主拍板 2026-08-30） */
+
+/* T6 修复：滑道/卡片行允许横向触摸滚动，减少 JS 干预 */
+.track, .filter-tags__track,
+.card__tags, .card__links, .card__title, .card__desc {
+  touch-action: pan-x pan-y;
+}

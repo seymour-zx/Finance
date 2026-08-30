@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>页面未找到 - 正协导航</title>
+  <meta name="description" content="您访问的页面不存在或已删除。返回正协导航首页，继续探索精选站点。">
+  <meta name="keywords" content="正协导航,404,页面未找到,网址导航">
+  <!-- favicon 用绝对域名：404 可能从任意深层路径触发，相对路径会失效 -->
+  <link rel="icon" type="image/svg+xml" href="https://zhengxie.com.cn/assets/images/logo.svg">
+  <meta name="theme-color" content="#9E1B22">
+  <meta property="og:title" content="页面未找到 - 正协导航">
+  <meta property="og:description" content="您访问的页面不存在或已删除。返回正协导航首页，继续探索精选站点。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zhengxie.com.cn/404.html">
+  <meta property="og:image" content="https://zhengxie.com.cn/assets/images/logo.svg">
+  <meta property="og:site_name" content="正协导航">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="页面未找到 - 正协导航">
+  <meta name="twitter:description" content="您访问的页面不存在或已删除。返回正协导航首页，继续探索精选站点。">
+  <link rel="apple-touch-icon" href="assets/images/logo.svg">
+  <!-- 暗色模式：仅当用户本地曾选暗色(localStorage='dark')才启用，不跟随系统偏好，与整站一致 -->
+  <script>
+    (function(){try{var t=localStorage.getItem('zx_theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();
+  </script>
+  <!-- 404 自包含：内联所需 CSS（主题变量 + hero + footer + 错误页样式），不依赖外部 style.css，
+       从任意深层路径触发也不会样式丢失 -->
+  <style>
+    :root {
+      --red: #9E1B22; --red-deep: #7A1418; --red-soft: #C25B61; --red-soft-deep: #A33A40;
+      --gold: #C5A572; --gold-bright: #D4AF37; --gold-deep: #B08D3E;
+      --bg: #FFFFFF; --bg-warm: #FAF6F0; --text: #1A1A1A; --text-sub: #5C5C5C;
+      --serif: "Noto Serif SC","Songti SC","SimSun",serif;
+      --sans: "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    [data-theme="dark"] {
+      --red: #E2604E; --red-deep: #C0392B; --red-soft: #3A2024; --red-soft-deep: #2A171A;
+      --gold: #C9A86A; --gold-bright: #D9B978; --gold-deep: #A07E3C;
+      --bg: #1E1B1F; --bg-warm: #2A252A; --text: #ECE6DF; --text-sub: #A89E95;
+      --serif: "Noto Serif SC","Songti SC","SimSun",serif;
+      --sans: "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { font-size: 16px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.6; }
+    .hero {
+      background: linear-gradient(180deg, var(--bg-warm) 0%, var(--bg) 100%);
+      text-align: center; padding: 56px 16px 44px; border-bottom: 1px solid var(--gold);
+    }
+    .hero__logo {
+      font-family: var(--serif); font-weight: 900; font-size: clamp(42px, 7vw, 76px);
+      letter-spacing: .06em;
+      background: linear-gradient(135deg, var(--red) 0%, var(--red-deep) 60%, var(--gold) 125%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero__slogan {
+      margin-top: 10px; font-family: var(--serif); font-size: clamp(15px, 2.2vw, 21px);
+      color: var(--red); letter-spacing: .18em;
+    }
+    .footer {
+      border-top: 1px solid var(--gold); background: var(--bg-warm); text-align: center;
+      padding: 26px 16px 30px; color: var(--text-sub); font-size: 13px;
+    }
+    .footer__copyright { letter-spacing: .06em; }
+    .error-page { min-height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px 20px; }
+    .error-page__code { font-family: var(--serif); font-size: clamp(80px, 18vw, 160px); font-weight: 900; background: linear-gradient(135deg, var(--red), var(--red-deep) 60%, var(--gold) 125%); -webkit-background-clip: text; background-clip: text; color: transparent; line-height: 1; }
+    .error-page__msg { font-family: var(--serif); font-size: clamp(18px, 3vw, 24px); color: var(--red); margin-top: 16px; letter-spacing: .1em; }
+    .error-page__desc { font-size: 14px; color: var(--text-sub); margin-top: 12px; max-width: 400px; }
+    .error-page__btn { display: inline-block; margin-top: 28px; padding: 12px 36px; border-radius: 999px; background: linear-gradient(135deg, var(--red), var(--red-deep)); color: #fff; text-decoration: none; font-size: 15px; letter-spacing: .1em; box-shadow: 0 4px 14px rgba(158, 27, 34, .2); transition: transform .15s ease, box-shadow .15s ease; }
+    .error-page__btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(158, 27, 34, .3); }
+    .error-page__link { display: block; margin-top: 16px; color: var(--text-sub); font-size: 13px; text-decoration: none; }
+    .error-page__link:hover { color: var(--red); }
+  </style>
+  <!-- ═══ 统计（与主页一致：GA4 + 百度统计×2，双域名各一份） ═══ -->
+  <!-- Google Analytics GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-B880S4NQVK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-B880S4NQVK');
+  </script>
+  <!-- 百度统计（com.cn 主站） -->
+  <script>
+  var _hmt = _hmt || [];
+  (function() {
+    var hm = document.createElement("script");
+    hm.src = "https://hm.baidu.com/hm.js?2f4df5057c929092e36a0d6357e35261";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+  })();
+  </script>
+</head>
+<body>
+  <header class="hero">
+    <h1 class="hero__logo">正协导航</h1>
+    <p class="hero__slogan">让每一次寻找，都不止于找到</p>
+  </header>
+  <main class="error-page">
+    <p class="error-page__code">404</p>
+    <p class="error-page__msg">页面未找到</p>
+    <p class="error-page__desc">您访问的页面不存在或已被移除。别担心，正协导航的精选站点仍在等您。</p>
+    <!-- 返回按钮由 JS 按来源(document.referrer)动态生成：站内→返回上一页 / 外链或搜索引擎跳入→返回正协导航首页 / 直接访问或无可识别来源→返回首页 -->
+    <span id="back-action"></span>
+    <a href="https://zhengxie.com.cn/pages/about/" class="error-page__link">了解正协导航</a>
+  </main>
+  <footer class="footer">
+    <p class="footer__copyright">© 2026 正协导航 · 让每一次寻找，都不止于找到</p>
+  </footer>
+  <!-- 按来源动态生成返回按钮 -->
+  <script>
+  (function () {
+    var HOME = 'https://zhengxie.com.cn/';
+    var SITE_HOST = 'zhengxie.com.cn';
+    var ref = (document.referrer || '').trim();
+    var box = document.getElementById('back-action');
+    if (!box) return;
+
+    // 判断来源类别
+    var isInternal = ref !== '' && ref.indexOf(SITE_HOST) !== -1;
+    var isExternal = ref !== '' && ref.indexOf(SITE_HOST) === -1;
+
+    // 工具：生成按钮
+    function btn(href, text, onClick) {
+      var a = document.createElement('a');
+      a.className = 'error-page__btn';
+      a.textContent = text;
+      if (href) { a.setAttribute('href', href); }
+      else { a.setAttribute('href', 'javascript:void(0)'); }
+      if (onClick) { a.addEventListener('click', onClick); }
+      return a;
+    }
+
+    var primary, secondary = null;
+
+    if (isInternal) {
+      // 站内跳转：优先返回上一页（history.back），不可回退时跳首页
+      primary = btn('', '返回上一页', function (e) {
+        e.preventDefault();
+        if (history.length > 1) { history.back(); }
+        else { window.location.href = HOME; }
+      });
+      secondary = btn(HOME, '返回正协导航首页', null);
+    } else if (isExternal) {
+      // 外链 / 搜索引擎跳入：只给"返回正协导航首页"（不提供"返回来源网站"——避免 JS 跳转伪造 ref 的安全风险，且 404 场景回来源站价值低）
+      primary = btn(HOME, '返回正协导航首页', null);
+    } else {
+      // 直接访问（地址栏/书签/扫码）或来源设了 no-referrer：只能回首页
+      primary = btn(HOME, '返回正协导航首页', null);
+    }
+
+    box.appendChild(primary);
+    if (secondary) {
+      var wrap = document.createElement('span');
+      wrap.style.display = 'block';
+      wrap.style.marginTop = '14px';
+      wrap.appendChild(secondary);
+      box.appendChild(wrap);
+    }
+  })();
+  </script>
+  <!-- 8 秒后自动跳转：站内优先返回上一页，否则回首页 -->
+  <script>
+  setTimeout(function(){
+    var ref=(document.referrer||'').trim();
+    if(ref!==''&&ref.indexOf('zhengxie.com.cn')!==-1){ if(history.length>1){history.back();return;} }
+    window.location.href='https://zhengxie.com.cn/';
+  },8000);
+  </script>
+</body>
+</html>
