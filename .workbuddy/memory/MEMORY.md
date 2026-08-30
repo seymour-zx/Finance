@@ -13,7 +13,7 @@
 - 定位=综合全品类；政协+民主党派=首页专题（吃流量）；绝不纯垂直
 - 名称/slogan 永不改：**正协导航**+「让每一次寻找，都不止于找到」
 - 做索引不做内容；切割避免假冒官方
-- **首次访问底部第三方声明条**（D-18）：关闭→localStorage→不再显示；未关→下次继续
+- **首次访问底部第三方声明条**（D-18）：关闭→localStorage 记时间戳→**30 天内不再显示、超期重显**；未关→下次继续
 
 ## 五铁律
 1. 单一权威：宪法+DEC 库；永不两处说法不同
@@ -48,8 +48,8 @@
 ## 架构要点（D-16 拼装引擎）
 - 页面=片段化拼装：pages.unified.xlsx 控制广告位（`1,3` 式）/GA4/百度/搜索框/导语；空=该页零对应代码
 - 统计/广告增删=改 xlsx 不改代码；境外保留三件套，迁移境内时 xlsx 关 GA4/AdSense
-- **待提醒**：ZX 打点已彻底删除（2026-08-30）；未来迁移可跑后端服务器+需事件分析→重新实现，到时提醒
-- 数据流：cards-pages/*.xlsx（编辑源）→ merge_cards.py → cards.unified.xlsx → build；造物主不改 unified
+- **待提醒**：ZX 已删（2026-08-30）；未来迁移后端+需事件分析→重新实现时提醒
+- 数据流：cards-pages/*.xlsx（编辑源）→ merge_cards.py → unified → build；造物主不改 unified
 
 ## 结构铁律（build HTML 必须与旧世界一致）
 - 结构/类名/id 与继承 main.js/style.css 完全一致（旧结构=契约）：分类行 `category-nav__inner+ul.category-nav__list.track#category-bar+li>h2>button`、logo 双文字、fav 星标文本 span（★/☆）、scroll-btns 4 状态
@@ -58,10 +58,19 @@
 - 新功能（random-bar/广告标识）只**新增元素**，禁改既有结构；改动先呈报
 - **无链接卡=空行占位**（`<div class="card__links"></div>`，不加提示文字——造物主拍板；"暂无网址"是 agent 自作主张已删）
 
+## 回归闸门（改 main.js 必跑）
+- **每次改 main.js 后必跑 `node assets/.build/qa-scroll-check.js`**（退出码 0=过）——滚动按钮是单点脆弱，一个运行时错误=全站 JS 死
+- 改声明条（#consent-bar）必跑 `assets/.build/qa-consent-check.js`（需 playwright-core + 本地 8899 服务；含旧 CSS 模拟）
+- 双场景：现代 smooth / 老内核降级；stub 必须用真实 index.html 卡片 + 覆盖「池为空」边界（广告卡当前 0 张）
+- scrollTo 用 safeScrollTo（smooth→降级两参数→120ms 未动再降级）；**CSS 禁 scroll-behavior:smooth**（与 JS scrollTo 冲突致完全失效——真根因 22:33）；任何"先锁后滚"必须保证滚失败也解锁（T6/小米）
+
+## README 铁律（改 README 必校 contract 06）
+- 公开层**纯手工流**教程（教手写 HTML，禁 xlsx/.py/.build）；零内部引用；目录树不列内部层；定位=综合全品类；不写已删功能；改后跑契约 06 校准清单
+
 ## Git 纪律
 - agent 不执行任何 git 命令；init/commit/push 由造物主执行
 
 ## 路线与现状
-- 十步路线见宪法 §四；进度：立宪✅分层✅身份✅第2-7步✅ → **第 8 步生成站点：build 落地+页面生成+逐字审计中**；剩 verify 3 豁免拍板 → 第 9 步对比提纯
+- 十步路线见宪法 §四；进度：立宪✅分层✅身份✅第2-9步✅ → **第 9 步对比提纯 ✅（P-A data 资产/P-B privacy 失真/P-C README 待拍板）** → 第 10 步取代上线（用户删壳）
 - **独立小世界愿景**：assets/=可运行本体；.workbuddy=内部治理（剥离不留）；可复制给其他造物主
 - DEC 库：宪法 §五（DEC-001~008）；产品决策（D/N）由 contracts/ 承载

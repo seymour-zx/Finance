@@ -21,6 +21,7 @@ import os
 import re
 import sys
 import json
+import hashlib
 import openpyxl
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -32,6 +33,17 @@ PAGES = os.path.join(XLSX, "pages.unified.xlsx")
 SITE_DOMAIN = "https://zhengxie.com.cn"
 BRAND = "正协导航"
 SLOGAN = "让每一次寻找，都不止于找到"
+
+# ── 资源版本戳（内容 hash，防浏览器缓存不同步——2026-08-30 造物主拍板方案 A）──
+def asset_ver(abs_path):
+    """取文件内容 md5 前 8 位作版本号；文件不可读返回 '0'。"""
+    try:
+        return hashlib.md5(open(abs_path, "rb").read()).hexdigest()[:8]
+    except OSError:
+        return "0"
+
+CSS_VER = asset_ver(os.path.join(BASE, "assets", "css", "style.css"))
+JS_VER = asset_ver(os.path.join(BASE, "assets", "js", "main.js"))
 
 # ── 广告位片段库（契约 03 §七：编号 = 片段索引；新增需 AdSense 后台建单元拿 slot）──
 AD_SLOTS = {
@@ -58,6 +70,23 @@ BAIDU_SCRIPT = ('<script>var _hmt=_hmt||[];(function(){var hm=document.createEle
                 'var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);})();</script>')
 FOUC = ('<script>(function(){try{var t=localStorage.getItem("zx_theme");'
         'if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>')
+
+# 首次访问声明条（D-18 + 30 天有效期）：独立内联脚本，不依赖 main.js——
+# 防单点脆弱（main.js 任一处运行时错误=全站 JS 死，声明条关闭不得被连累；2026-08-30 23:47）
+NOTICE_SCRIPT = """  <script>
+  (function () {
+    var bar = document.getElementById('consent-bar');
+    var btn = document.getElementById('consent-close');
+    if (!bar) return;
+    var EXP = 30 * 24 * 60 * 60 * 1000, ts = 0;
+    try { var raw = localStorage.getItem('zx_notice_closed'); if (raw && /^\\d{13}$/.test(raw)) ts = parseInt(raw, 10); } catch (e) {}
+    if (ts && (Date.now() - ts) <= EXP) { bar.hidden = true; return; }
+    if (btn) btn.addEventListener('click', function () {
+      bar.hidden = true;
+      try { localStorage.setItem('zx_notice_closed', String(Date.now())); } catch (e) {}
+    });
+  })();
+  </script>"""
 
 
 def read_xlsx(path):
@@ -130,6 +159,9 @@ def frag_head(page, dp, has_ad, rel="", pages=None):
         pre.append('<link rel="preconnect" href="https://pagead2.googlesyndication.com">')
     return f"""  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="{esc(desc)}">
   <meta name="keywords" content="{esc(kws)}">
@@ -148,7 +180,7 @@ def frag_head(page, dp, has_ad, rel="", pages=None):
   <meta name="theme-color" content="#9E1B22" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1E1B1F" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="{rel}assets/json/manifest.json">
-  <link rel="stylesheet" href="{rel}assets/css/style.css">
+  <link rel="stylesheet" href="{rel}assets/css/style.css?v={CSS_VER}">
   <link rel="icon" type="image/svg+xml" href="{rel}assets/images/logo.svg">
   <link rel="apple-touch-icon" href="{rel}assets/images/logo.svg">
   {FOUC}
@@ -296,11 +328,11 @@ def frag_category_nav(categories, active="all"):
         <span class="category-nav__fav-star" aria-hidden="true">☆</span>
         <span class="category-nav__fav-text" aria-hidden="true"><span>本地</span><span>收藏</span></span>
       </button>
-      <div class="random-bar" id="random-bar" hidden>
-        <span>🎲 随机漫步</span>
-        <button type="button" class="random-btn" id="random-refresh">换一批</button>
-        <button type="button" class="random-btn random-btn--ghost" id="random-exit">退出</button>
-      </div>
+    </div>
+    <div class="random-bar" id="random-bar" hidden>
+      <span>🎲 随机漫步</span>
+      <button type="button" class="random-btn" id="random-refresh">换一批</button>
+      <button type="button" class="random-btn random-btn--ghost" id="random-exit">退出</button>
     </div>
   </nav>
 """
@@ -589,17 +621,17 @@ def frag_footer(rel="", show_random=True):
     <div class="footer__inner wrap">
       <p class="footer__copyright">© 2026 {BRAND} · {SLOGAN}</p>
       <nav class="footer__nav" aria-label="页脚导航">
-        <a target="_self" href="{rel}index.html">首页</a>
-        <a target="_self" href="{rel}topics/">专题导航</a>
-        <a target="_self" href="{rel}pages/overview/">网站全景</a>
-        <a target="_self" href="{rel}pages/guide/">使用指南</a>
-        <a target="_self" href="{rel}pages/submit/">收录申请</a>
-        <a target="_self" href="{rel}pages/about/">关于本站</a>
-        <a target="_self" href="{rel}pages/contact/">联系我们</a>
-        <a target="_self" href="{rel}pages/privacy/">隐私政策</a>
-        <a target="_self" href="{rel}pages/disclaimer/">免责声明</a>
-        <a target="_self" href="{rel}pages/sitemap/">站点地图</a>
-        <a target="_self" href="{rel}pages/changelog/">更新日志</a>
+        <a target="_self" href="{SITE_DOMAIN}/">首页</a>
+        <a target="_self" href="{SITE_DOMAIN}/topics/">专题导航</a>
+        <a target="_self" href="{SITE_DOMAIN}/pages/overview/">网站全景</a>
+        <a target="_self" href="{SITE_DOMAIN}/pages/guide/">使用指南</a>
+        <a target="_self" href="{SITE_DOMAIN}/pages/submit/">收录申请</a>
+        <a target="_self" href="{SITE_DOMAIN}/pages/about/">关于本站</a>
+        <a target="_self" href="{SITE_DOMAIN}/pages/contact/">联系我们</a>
+        <a target="_self" href="{SITE_DOMAIN}/pages/privacy/">隐私政策</a>
+        <a target="_self" href="{SITE_DOMAIN}/pages/disclaimer/">免责声明</a>
+        <a target="_self" href="{SITE_DOMAIN}/pages/sitemap/">站点地图</a>
+        <a target="_self" href="{SITE_DOMAIN}/pages/changelog/">更新日志</a>
       </nav>
       <div class="footer__tools">
 {tools}      </div>
@@ -686,7 +718,8 @@ def build_page(dp, page, cards, categories, pages):
   <div class="empty-state" id="empty-state" hidden><p class="empty-state__text">没有找到匹配的结果，换个关键词或分类试试</p></div>
 {frag_footer(rel)}
 {frag_scroll_btns()}
-  <script src="{rel}assets/js/main.js"></script>
+{NOTICE_SCRIPT}
+  <script src="{rel}assets/js/main.js?v={JS_VER}"></script>
 </body>
 </html>
 """
@@ -763,7 +796,7 @@ def build_topics_hub(page, pages, rel):
     cards = []
     for d in order:
         if d in pages:
-            url = rel + ("index.html" if d == "/" else d + "/")
+            url = SITE_DOMAIN + ("/" if d == "/" else "/" + d + "/")   # 页面导航内链 = 完整 URL（造物主拍板 B 方案）
             cards.append(f"""      <a class="channel-card" href="{url}">
         <div class="channel-card__icon" aria-hidden="true">{icons.get(d, '站')}</div>
         <h3 class="channel-card__title">{labels.get(d, d)}</h3>
@@ -835,6 +868,17 @@ def main():
             write(os.path.join(BASE, "topics", "index.html"), html)
         else:
             write(os.path.join(BASE, *dp.split("/"), "index.html"), html)
+    # 手写页 css 版本戳注入（幂等：仅当 href 无 ?v= 时替换，不碰正文）
+    old_css = 'href="../../assets/css/style.css"'
+    new_css = f'href="../../assets/css/style.css?v={CSS_VER}"'
+    for pg in sorted(os.listdir(os.path.join(BASE, "pages"))):
+        idx = os.path.join(BASE, "pages", pg, "index.html")
+        if not os.path.isfile(idx):
+            continue
+        s = open(idx, encoding="utf-8").read()
+        if old_css in s:
+            open(idx, "w", encoding="utf-8").write(s.replace(old_css, new_css))
+            print(f"  版本戳注入: pages/{pg}/index.html")
     print("=" * 50)
     print("生成完成。")
 

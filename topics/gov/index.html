@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="正协导航政务导航频道：汇集全国人民代表大会及地方各级人大官方入口，与国务院、国家政务服务平台及主要国务院组成部门官方入口，覆盖立法监督、宏观政策、民生办事与行业监管等权威政务信息，一键直达官方平台。">
   <meta name="keywords" content="政务导航,人大,人民代表大会,国务院,政务机构,政府部门,官方入口,政务服务">
@@ -21,7 +24,7 @@
   <meta name="theme-color" content="#9E1B22" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1E1B1F" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="../../assets/json/manifest.json">
-  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=5ae56cf0">
   <link rel="icon" type="image/svg+xml" href="../../assets/images/logo.svg">
   <link rel="apple-touch-icon" href="../../assets/images/logo.svg">
   <script>(function(){try{var t=localStorage.getItem("zx_theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
@@ -62,11 +65,11 @@
         <span class="category-nav__fav-star" aria-hidden="true">☆</span>
         <span class="category-nav__fav-text" aria-hidden="true"><span>本地</span><span>收藏</span></span>
       </button>
-      <div class="random-bar" id="random-bar" hidden>
-        <span>🎲 随机漫步</span>
-        <button type="button" class="random-btn" id="random-refresh">换一批</button>
-        <button type="button" class="random-btn random-btn--ghost" id="random-exit">退出</button>
-      </div>
+    </div>
+    <div class="random-bar" id="random-bar" hidden>
+      <span>🎲 随机漫步</span>
+      <button type="button" class="random-btn" id="random-refresh">换一批</button>
+      <button type="button" class="random-btn random-btn--ghost" id="random-exit">退出</button>
     </div>
   </nav>
     <section class="site-search" aria-label="站内筛选">
@@ -149,17 +152,17 @@
     <div class="footer__inner wrap">
       <p class="footer__copyright">© 2026 正协导航 · 让每一次寻找，都不止于找到</p>
       <nav class="footer__nav" aria-label="页脚导航">
-        <a target="_self" href="../../index.html">首页</a>
-        <a target="_self" href="../../topics/">专题导航</a>
-        <a target="_self" href="../../pages/overview/">网站全景</a>
-        <a target="_self" href="../../pages/guide/">使用指南</a>
-        <a target="_self" href="../../pages/submit/">收录申请</a>
-        <a target="_self" href="../../pages/about/">关于本站</a>
-        <a target="_self" href="../../pages/contact/">联系我们</a>
-        <a target="_self" href="../../pages/privacy/">隐私政策</a>
-        <a target="_self" href="../../pages/disclaimer/">免责声明</a>
-        <a target="_self" href="../../pages/sitemap/">站点地图</a>
-        <a target="_self" href="../../pages/changelog/">更新日志</a>
+        <a target="_self" href="https://zhengxie.com.cn/">首页</a>
+        <a target="_self" href="https://zhengxie.com.cn/topics/">专题导航</a>
+        <a target="_self" href="https://zhengxie.com.cn/pages/overview/">网站全景</a>
+        <a target="_self" href="https://zhengxie.com.cn/pages/guide/">使用指南</a>
+        <a target="_self" href="https://zhengxie.com.cn/pages/submit/">收录申请</a>
+        <a target="_self" href="https://zhengxie.com.cn/pages/about/">关于本站</a>
+        <a target="_self" href="https://zhengxie.com.cn/pages/contact/">联系我们</a>
+        <a target="_self" href="https://zhengxie.com.cn/pages/privacy/">隐私政策</a>
+        <a target="_self" href="https://zhengxie.com.cn/pages/disclaimer/">免责声明</a>
+        <a target="_self" href="https://zhengxie.com.cn/pages/sitemap/">站点地图</a>
+        <a target="_self" href="https://zhengxie.com.cn/pages/changelog/">更新日志</a>
       </nav>
       <div class="footer__tools">
         <button type="button" class="footer__random" id="random-site">随机漫步</button>
@@ -196,6 +199,41 @@
     </button>
   </div>
 
-  <script src="../../assets/js/main.js"></script>
+  <script>
+  (function () {
+    var bar = document.getElementById('consent-bar');
+    var btn = document.getElementById('consent-close');
+    if (!bar) return;
+    var EXP = 30 * 24 * 60 * 60 * 1000, ts = 0;
+    /* 滚动按钮避让：不依赖 :has()（需 Edge 105+，老内核/IE 模式不生效会导致滚动按钮压住关闭按钮），
+       改按声明条实测高度内联计算，旧 CSS 同样生效 */
+    function liftScrollBtns(on) {
+      var sb = document.getElementById('scroll-btns');
+      if (!sb) return;
+      if (!on) { sb.style.bottom = ''; return; }
+      var base = window.innerWidth <= 639 ? 16 : 24;
+      sb.style.bottom = ((bar.offsetHeight || 0) + base) + 'px';
+    }
+    /* 隐藏三重兜底：hidden 属性 + 内联 display（免疫缺 [hidden] 规则的旧 CSS 缓存）+ 撤回避让 */
+    function hideBar() {
+      bar.hidden = true;
+      bar.style.display = 'none';
+      try { document.body.classList.remove('has-notice'); } catch (e) {}
+      liftScrollBtns(false);
+    }
+    function closeBar() {
+      hideBar();
+      try { localStorage.setItem('zx_notice_closed', String(Date.now())); } catch (e) {}
+    }
+    try { var raw = localStorage.getItem('zx_notice_closed'); if (raw && /^\d{13}$/.test(raw)) ts = parseInt(raw, 10); } catch (e) {}
+    if (ts && (Date.now() - ts) <= EXP) { hideBar(); return; }
+    if (bar.hidden || bar.style.display === 'none') { hideBar(); return; }
+    try { document.body.classList.add('has-notice'); } catch (e) {}
+    liftScrollBtns(true);
+    window.addEventListener('resize', function () { if (!bar.hidden) { liftScrollBtns(true); } });
+    if (btn) btn.addEventListener('click', closeBar);
+  })();
+  </script>
+  <script src="../../assets/js/main.js?v=cd3b45da"></script>
 </body>
 </html>

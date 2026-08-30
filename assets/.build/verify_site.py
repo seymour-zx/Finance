@@ -102,10 +102,12 @@ def check_1_broken_paths(pages):
                     continue
                 if not url.strip():
                     continue
-                target = os.path.normpath(os.path.join(base, unquote(url)))
+                # 剥离 query（?v= 版本戳）与 fragment 再查文件存在性
+                clean_url = url.split("?")[0].split("#")[0]
+                target = os.path.normpath(os.path.join(base, unquote(clean_url)))
                 if url.startswith("/"):
                     # 站点根绝对路径（部署后有效）：按站点根检查
-                    target = os.path.normpath(os.path.join(ROOT, url.lstrip("/")))
+                    target = os.path.normpath(os.path.join(ROOT, clean_url.lstrip("/")))
                 if not os.path.exists(target):
                     bad.append("%s -> %s" % (pg, url))
     return bad
@@ -250,8 +252,28 @@ ADVICE = {
 }
 
 
-def build_xlsx(problems, report_path):
-    """生成 xlsx 报告：汇总 + 红线/严重/一般 分 sheet。"""
+def load_prev_decisions(report_path):
+    """读旧报告「问题 → 造物主决定」映射（契约 04 闭环：豁免/上线/修复继承，避免每次重跑丢失拍板）。"""
+    dec = {}
+    if not os.path.exists(report_path):
+        return dec
+    try:
+        wb = openpyxl.load_workbook(report_path)
+        for sn in ("红线", "严重", "一般"):
+            if sn not in wb.sheetnames:
+                continue
+            ws = wb[sn]
+            for row in ws.iter_rows(min_row=2, values_only=True):
+                if len(row) >= 6 and row[5] in ("豁免", "上线", "修复"):
+                    dec[row[3]] = row[5]
+    except Exception:
+        pass
+    return dec
+
+
+def build_xlsx(problems, report_path, prev_dec=None):
+    """生成 xlsx 报告：汇总 + 红线/严重/一般 分 sheet。prev_dec=旧报告决定映射（豁免继承）。"""
+    prev_dec = prev_dec or {}
     wb = openpyxl.Workbook()
     hfill = PatternFill("solid", fgColor="9E1B22")
     red_fill = PatternFill("solid", fgColor="F8CBAD")
@@ -284,7 +306,7 @@ def build_xlsx(problems, report_path):
             c.font = Font(bold=True, color="FFFFFF"); c.fill = hfill
         for pg, cid, label, lv, problem in problems:
             if lv == level:
-                row = [pg, "%s %s" % (cid, label), lv, problem, ADVICE.get(cid, ""), ""]
+                row = [pg, "%s %s" % (cid, label), lv, problem, ADVICE.get(cid, ""), prev_dec.get(problem, "")]
                 ws2.append(row)
                 for cell in ws2[ws2.max_row]:
                     cell.fill = level_fill[level]
@@ -326,7 +348,10 @@ def main():
     os.makedirs(REPORT_DIR, exist_ok=True)
     ts = datetime.date.today().strftime("%Y%m%d")
     report = os.path.join(REPORT_DIR, "verify-report-%s.xlsx" % ts)
-    build_xlsx(problems, report)
+    prev_dec = load_prev_decisions(report)   # 契约 04 闭环：继承旧报告拍板（豁免/上线/修复）
+    build_xlsx(problems, report, prev_dec)
+    if prev_dec:
+        print("已继承上次拍板 %d 条（豁免/上线/修复）" % len(prev_dec))
     print("xlsx 报告：%s" % report)
     print("→ 请审阅报告，逐条标「上线/修复/豁免」，保存后即为拍板（人治闸门，D-10）")
 
