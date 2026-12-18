@@ -1,0 +1,7 @@
+TB科目数: 6
+1000-00 | To
+1111-00 | Cash
+1420-04 | Accumulated Depreciation - Furniture & Fixtures
+5120-01 | Production Cost
+5320-05 | 
+5320-06 | Security Expenses
