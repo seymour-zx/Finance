@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "operation": "organize",
+  "scope": "04_科目与规则/.GY_泰国会计准则科目表COA_2025_v1_财务全套含账务报表审计结账_20261218.ref 内部中间产物归类",
+  "note": "仅移动无脚本依赖的日志与PDF提取文本；脚本/JSON/成果XLSX保持原位。撤销时按逆序把每个文件从to路径移回from路径。",
+  "moves": [
+    { "from": ".pdf_ledger/gl.err.log", "to": "_中间产物_日志与文本/pdf_ledger_gl.err.log" },
+    { "from": ".pdf_ledger/journal.err.log", "to": "_中间产物_日志与文本/pdf_ledger_journal.err.log" },
+    { "from": ".pdf_ledger/tb.err.log", "to": "_中间产物_日志与文本/pdf_ledger_tb.err.log" },
+    { "from": ".pdf_ledger/gl.txt", "to": "_中间产物_日志与文本/pdf_ledger_gl.txt" },
+    { "from": ".pdf_ledger/journal.txt", "to": "_中间产物_日志与文本/pdf_ledger_journal.txt" },
+    { "from": ".pdf_ledger/tb.txt", "to": "_中间产物_日志与文本/pdf_ledger_tb.txt" },
+    { "from": ".pdf_ledger/tb2.txt", "to": "_中间产物_日志与文本/pdf_ledger_tb2.txt" },
+    { "from": ".pdf_ledger/tb_accounts.txt", "to": "_中间产物_日志与文本/pdf_ledger_tb_accounts.txt" },
+    { "from": ".pdf_th/err.log", "to": "_中间产物_日志与文本/pdf_th_err.log" },
+    { "from": ".pdf_th/th.txt", "to": "_中间产物_日志与文本/pdf_th_th.txt" }
+  ]
+}

@@ -1,0 +1,197 @@
+[
+ {
+  "code": "1604",
+  "en": "Construction in progress",
+  "cn": "在建工程"
+ },
+ {
+  "code": "1604.08",
+  "en": "Construction in progress",
+  "cn": "在建工程"
+ },
+ {
+  "code": "5001",
+  "en": "Production Cost",
+  "cn": "生产成本"
+ },
+ {
+  "code": "5001.01",
+  "en": "Production Cost",
+  "cn": "生产成本"
+ },
+ {
+  "code": "5001.01.01",
+  "en": "Purchases raw material",
+  "cn": "原材料采购"
+ },
+ {
+  "code": "5001.01.02",
+  "en": "wage",
+  "cn": "工资"
+ },
+ {
+  "code": "5001.01.03",
+  "en": "Fuel costs for machinery",
+  "cn": "机器燃料费"
+ },
+ {
+  "code": "5001.01.04",
+  "en": "Production Cost",
+  "cn": "生产成本"
+ },
+ {
+  "code": "5001.02",
+  "en": "Production Cost",
+  "cn": "生产成本"
+ },
+ {
+  "code": "5001.02.01",
+  "en": "Purchases raw material",
+  "cn": "原材料采购"
+ },
+ {
+  "code": "5001.02.02",
+  "en": "wage",
+  "cn": "工资"
+ },
+ {
+  "code": "5001.02.03",
+  "en": "Consumables",
+  "cn": "耗材"
+ },
+ {
+  "code": "5001.02.04",
+  "en": "Fuel costs for machinery",
+  "cn": "机器燃料费"
+ },
+ {
+  "code": "5001.04",
+  "en": "Production Cost",
+  "cn": "生产成本"
+ },
+ {
+  "code": "5001.04.01",
+  "en": "Purchases raw material",
+  "cn": "原材料采购"
+ },
+ {
+  "code": "5001.04.02",
+  "en": "wage",
+  "cn": "工资"
+ },
+ {
+  "code": "5001.04.03",
+  "en": "Fuel costs for machinery",
+  "cn": "机器燃料费"
+ },
+ {
+  "code": "5001.04.04",
+  "en": "Production Cost",
+  "cn": "生产成本"
+ },
+ {
+  "code": "5001.05",
+  "en": "Work-In-Process",
+  "cn": "在产品"
+ },
+ {
+  "code": "5001.05.01",
+  "en": "Purchases raw material",
+  "cn": "原材料采购"
+ },
+ {
+  "code": "5001.05.02",
+  "en": "wage",
+  "cn": "工资"
+ },
+ {
+  "code": "5001.05.03",
+  "en": "Fuel costs for machinery",
+  "cn": "机器燃料费"
+ },
+ {
+  "code": "5001.05.04",
+  "en": "Production Cost",
+  "cn": "生产成本"
+ },
+ {
+  "code": "5001.06",
+  "en": "Production Cost",
+  "cn": "生产成本"
+ },
+ {
+  "code": "5001.06.01",
+  "en": "Purchases raw material",
+  "cn": "原材料采购"
+ },
+ {
+  "code": "5001.06.02",
+  "en": "wage",
+  "cn": "工资"
+ },
+ {
+  "code": "5001.06.03",
+  "en": "Fuel costs for machinery",
+  "cn": "机器燃料费"
+ },
+ {
+  "code": "5001.06.04",
+  "en": "Production Cost",
+  "cn": "生产成本"
+ },
+ {
+  "code": "5101",
+  "en": "Production Cost",
+  "cn": "生产成本"
+ },
+ {
+  "code": "5101.01",
+  "en": "wage",
+  "cn": "工资"
+ },
+ {
+  "code": "5101.03.02",
+  "en": "Consumables",
+  "cn": "耗材"
+ },
+ {
+  "code": "5101.04",
+  "en": "Consumables",
+  "cn": "耗材"
+ },
+ {
+  "code": "5101.05",
+  "en": "Depreciation-Machinery and equipment",
+  "cn": "机器设备折旧"
+ },
+ {
+  "code": "5101.08",
+  "en": "Electricity",
+  "cn": "电费"
+ },
+ {
+  "code": "5101.10",
+  "en": "Consumables",
+  "cn": "耗材"
+ },
+ {
+  "code": "5101.11",
+  "en": "RENT",
+  "cn": "租金"
+ },
+ {
+  "code": "6113",
+  "en": "Other Income",
+  "cn": "其他收入"
+ },
+ {
+  "code": "6113.01",
+  "en": "Other Income",
+  "cn": "其他收入"
+ },
+ {
+  "code": "6113.05",
+  "en": "Other Income",
+  "cn": "其他收入"
+ }
+]
