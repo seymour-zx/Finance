@@ -38,15 +38,15 @@
 </shape>
 <shape type="text" topLeftX="348" topLeftY="232" width="264" height="146">
   <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.6">
-    <p>将218页2025 Journal PDF解析为可检索的Excel序时账：3,798条分录全部平衡，借贷各675,193,743.11泰铢；附注1—10与审计底稿28项明细零差异。</p>
+    <p>以事务所提供的218页2025 Journal为起点，转3,798条分录并与集团CAS报表逐项匹配，差异可追溯；附注1—10与审计底稿28项明细零差异。另补录5个账户银行流水PDF、合并为全账户一张表，9月向集团公司按期提供证监局所需资料。</p>
   </content>
 </shape>
 <line startX="348" startY="388" endX="612" endY="388"><border color="rgba(214,224,240,1)" width="1"/></line>
 <shape type="text" topLeftX="348" topLeftY="396" width="264" height="38">
-  <content textType="body" fontSize="21" bold="true" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="top"><p>218页 → 3,798条</p></content>
+  <content textType="body" fontSize="21" bold="true" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="top"><p>3,798条 ↔ CAS报表</p></content>
 </shape>
 <shape type="text" topLeftX="348" topLeftY="436" width="264" height="18">
-  <content textType="caption" fontSize="9.5" color="rgba(90,104,128,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>PDF序时账转为结构化数据</p></content>
+  <content textType="caption" fontSize="9.5" color="rgba(90,104,128,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>序时账与集团CAS报表逐项匹配</p></content>
 </shape>
 <shape type="text" topLeftX="640" topLeftY="162" width="264" height="36">
   <content textType="body" fontSize="26" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left" verticalAlign="top"><p>03</p></content>

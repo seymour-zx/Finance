@@ -26,8 +26,8 @@
 <line startX="392" startY="160" endX="392" endY="224"><border color="rgba(214,224,240,1)" width="1"/></line>
 <shape type="text" topLeftX="408" topLeftY="158" width="480" height="70">
   <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.55">
-    <p><span bold="true" color="rgba(3,52,170,1)" fontFamily="Arial">KR1</span>　5—11月连续7期按期出具三表及附注，按期率7/7</p>
-    <p><span bold="true" color="rgba(3,52,170,1)" fontFamily="Arial">KR2</span>　5—6月完成审计补资料与问询回复，7月后收尾，30笔调整全部入账</p>
+    <p><span bold="true" color="rgba(3,52,170,1)" fontFamily="Arial">KR1</span>　5—11月连续7期按期出具三表，完成率7/7</p>
+    <p><span bold="true" color="rgba(3,52,170,1)" fontFamily="Arial">KR2</span>　5—6月完成审计补资料，7月后收尾</p>
     <p><span bold="true" color="rgba(3,52,170,1)" fontFamily="Arial">KR3</span>　税费清缴与台账管理到位，各税种按期申报，无逾期漏报</p>
   </content>
 </shape>
@@ -46,8 +46,8 @@
 <line startX="392" startY="256" endX="392" endY="320"><border color="rgba(214,224,240,1)" width="1"/></line>
 <shape type="text" topLeftX="408" topLeftY="254" width="480" height="70">
   <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.55">
-    <p><span bold="true" color="rgba(3,52,170,1)" fontFamily="Arial">KR1</span>　9月定稿258个会计科目与三表勾稽规则（14类取数公式）</p>
-    <p><span bold="true" color="rgba(3,52,170,1)" fontFamily="Arial">KR2</span>　10月将218页Journal PDF转为3,798条分录，借贷各6.75亿泰铢平衡</p>
+    <p><span bold="true" color="rgba(3,52,170,1)" fontFamily="Arial">KR1</span>　10月定稿258个会计科目与三表勾稽规则（14类取数公式）</p>
+    <p><span bold="true" color="rgba(3,52,170,1)" fontFamily="Arial">KR2</span>　11月将事务所提供的218页Journal转为3,798条分录，并与集团CAS报表逐项匹配</p>
     <p><span bold="true" color="rgba(3,52,170,1)" fontFamily="Arial">KR3</span>　12月上线2024—2026三套账，2025年与源试算平衡表零差异</p>
   </content>
 </shape>

@@ -127,7 +127,7 @@
   <content textType="body" fontSize="12" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>月度报表模块缺失</p></content>
 </shape>
 <shape id="c15_10" type="text" topLeftX="92" topLeftY="284" width="360" height="40">
-  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.45"><p>现有账套为年度数据底座，月结仍需手工汇总，报表时效未达标。</p></content>
+  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.45"><p>现有账套为年度数据底座，月结仍需手工汇总，报表出具效率有优化空间。</p></content>
 </shape>
 <shape id="c15_11" type="text" topLeftX="56" topLeftY="338" width="34" height="24">
   <content textType="body" fontSize="16" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left"><p>03</p></content>
