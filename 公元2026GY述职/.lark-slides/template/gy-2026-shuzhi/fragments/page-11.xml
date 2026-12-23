@@ -1,0 +1,105 @@
+<shape type="rect" topLeftX="56" topLeftY="129" width="48" height="4">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="92" width="790" height="34">
+  <content textType="title" fontSize="24" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.1" verticalAlign="top">
+    <p>单账承接两套准则：法定主账不动，CAS调整层独立可追溯</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="742" topLeftY="100" width="162" height="20">
+  <content textType="caption" fontSize="10.5" color="rgba(90,104,128,1)" fontFamily="Arial" textAlign="right" letterSpacing="1.2"><p>03 · 准则衔接</p></content>
+</shape>
+<shape type="rect" topLeftX="56" topLeftY="152" width="450" height="64">
+  <fill><fillColor color="rgba(10,26,74,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="72" topLeftY="158" width="420" height="24">
+  <content textType="body" fontSize="14" bold="true" color="rgba(255,255,255,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>法定主账｜TFRS for NPAEs</p></content>
+</shape>
+<shape type="text" topLeftX="72" topLeftY="184" width="420" height="20">
+  <content textType="caption" fontSize="10" color="rgba(210,225,250,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>按泰国准则逐笔记账，直接出具泰国法定报表</p></content>
+</shape>
+<line startX="281" startY="218" endX="281" endY="242"><border color="rgba(3,52,170,1)" width="2"/><endArrow type="arrow"/></line>
+<shape type="text" topLeftX="292" topLeftY="219" width="200" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(90,104,128,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>科目映射 ＋ 月度调整</p></content>
+</shape>
+<shape type="rect" topLeftX="56" topLeftY="248" width="450" height="64">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="72" topLeftY="254" width="420" height="24">
+  <content textType="body" fontSize="14" bold="true" color="rgba(255,255,255,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>CAS调整层｜映射 · CADJ · 差异桥表</p></content>
+</shape>
+<shape type="text" topLeftX="72" topLeftY="280" width="420" height="20">
+  <content textType="caption" fontSize="10" color="rgba(210,225,250,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>在复制的调整账上做CADJ分录，生成集团CAS口径</p></content>
+</shape>
+<line startX="281" startY="314" endX="281" endY="338"><border color="rgba(3,52,170,1)" width="2"/><endArrow type="arrow"/></line>
+<shape type="text" topLeftX="292" topLeftY="315" width="200" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(90,104,128,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>仅调申报表，不入账</p></content>
+</shape>
+<shape type="rect" topLeftX="56" topLeftY="344" width="450" height="64">
+  <fill><fillColor color="rgba(232,240,255,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="72" topLeftY="350" width="420" height="24">
+  <content textType="body" fontSize="14" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>税务调整层｜VAT 7% · WHT · CIT 20% · PND</p></content>
+</shape>
+<shape type="text" topLeftX="72" topLeftY="376" width="420" height="20">
+  <content textType="caption" fontSize="10" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>税务口径与账务口径分离，申报表单独调整</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="422" width="450" height="22">
+  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left"><p><span bold="true" color="rgba(3,52,170,1)">输出：</span>泰国法定报表｜集团CAS口径报表｜税务申报表</p></content>
+</shape>
+<shape type="text" topLeftX="540" topLeftY="150" width="364" height="26">
+  <content textType="body" fontSize="14" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>2027年并行试运行，2028年1月1日切换</p></content>
+</shape>
+<shape type="rect" topLeftX="540" topLeftY="184" width="72" height="30">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="540" topLeftY="188" width="72" height="22">
+  <content textType="caption" fontSize="11" bold="true" color="rgba(255,255,255,1)" fontFamily="Arial" textAlign="center"><p>2027 Q1</p></content>
+</shape>
+<shape type="text" topLeftX="624" topLeftY="187" width="280" height="24">
+  <content textType="body" fontSize="11" color="rgba(31,41,64,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>差异清单与科目—CAS行项目映射确认</p></content>
+</shape>
+<shape type="rect" topLeftX="540" topLeftY="230" width="72" height="30">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="540" topLeftY="234" width="72" height="22">
+  <content textType="caption" fontSize="11" bold="true" color="rgba(255,255,255,1)" fontFamily="Arial" textAlign="center"><p>2027 Q2</p></content>
+</shape>
+<shape type="text" topLeftX="624" topLeftY="233" width="280" height="24">
+  <content textType="body" fontSize="11" color="rgba(31,41,64,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>CADJ调整分录模板、差异桥表上线</p></content>
+</shape>
+<shape type="rect" topLeftX="540" topLeftY="276" width="72" height="30">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="540" topLeftY="280" width="72" height="22">
+  <content textType="caption" fontSize="11" bold="true" color="rgba(255,255,255,1)" fontFamily="Arial" textAlign="center"><p>2027 Q3-4</p></content>
+</shape>
+<shape type="text" topLeftX="624" topLeftY="279" width="280" height="24">
+  <content textType="body" fontSize="11" color="rgba(31,41,64,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>与法定账并行试运行，逐月对账修正</p></content>
+</shape>
+<shape type="rect" topLeftX="540" topLeftY="322" width="72" height="30">
+  <fill><fillColor color="rgba(10,26,74,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="540" topLeftY="326" width="72" height="22">
+  <content textType="caption" fontSize="10" bold="true" color="rgba(255,255,255,1)" fontFamily="Arial" textAlign="center"><p>2028.1.1</p></content>
+</shape>
+<shape type="text" topLeftX="624" topLeftY="325" width="280" height="24">
+  <content textType="body" fontSize="11" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>单账正式切换，桥表锁定期初数</p></content>
+</shape>
+<line startX="540" startY="372" endX="904" endY="372"><border color="rgba(214,224,240,1)" width="1"/></line>
+<shape type="text" topLeftX="540" topLeftY="380" width="364" height="22">
+  <content textType="body" fontSize="11" bold="true" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>三条设计原则</p></content>
+</shape>
+<shape type="text" topLeftX="540" topLeftY="404" width="364" height="62">
+  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.5">
+    <p>· 主账不改：法定账保持泰国准则原貌</p>
+    <p>· 调整可逆：CADJ分录按映射可追溯、可回滚</p>
+    <p>· 差异可解释：桥表逐项说明两套准则的差异</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="506" width="780" height="18">
+  <content textType="caption" fontSize="8.5" color="rgba(120,132,152,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>注：CADJ为CAS调整分录（CAS Adjustment）；TFRS for NPAEs为泰国非公共责任实体财务报告准则。</p></content>
+</shape>
+<shape type="text" topLeftX="860" topLeftY="506" width="44" height="18">
+  <content textType="caption" fontSize="9" color="rgba(120,132,152,1)" fontFamily="Arial" textAlign="right"><p>11</p></content>
+</shape>

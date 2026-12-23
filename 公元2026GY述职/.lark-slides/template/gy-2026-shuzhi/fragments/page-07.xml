@@ -1,0 +1,81 @@
+<shape type="rect" topLeftX="56" topLeftY="129" width="48" height="4">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="92" width="790" height="34">
+  <content textType="title" fontSize="24" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.1" verticalAlign="top">
+    <p>入职7个月，三条主线把账算准、把合规守住、把体系搭起来</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="742" topLeftY="100" width="162" height="20">
+  <content textType="caption" fontSize="10.5" color="rgba(90,104,128,1)" fontFamily="Arial" textAlign="right" letterSpacing="1.2">
+    <p>02 · 重点履职</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="158" width="64" height="44">
+  <content textType="body" fontSize="32" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left" verticalAlign="top"><p>01</p></content>
+</shape>
+<shape type="text" topLeftX="126" topLeftY="156" width="560" height="28">
+  <content textType="body" fontSize="17" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>全盘核算与报表</p></content>
+</shape>
+<shape type="text" topLeftX="126" topLeftY="188" width="560" height="52">
+  <content textType="body" fontSize="11.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.5">
+    <p>5—7月在台州远程处理账务，7月12日赴泰完成账套、资料与对接关系移交；5—11月完成7期三表及附注，11月末资产总计2.61亿泰铢，三表勾稽相符。</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="716" topLeftY="150" width="188" height="48">
+  <content textType="body" fontSize="28" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="right" verticalAlign="top"><p>7<span fontSize="14" fontFamily="Microsoft YaHei"> 期</span></p></content>
+</shape>
+<shape type="text" topLeftX="716" topLeftY="199" width="188" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(90,104,128,1)" fontFamily="Microsoft YaHei" textAlign="right"><p>5—11月报表编报</p></content>
+</shape>
+<line startX="56" startY="252" endX="904" endY="252"><border color="rgba(214,224,240,1)" width="1"/></line>
+<shape type="text" topLeftX="56" topLeftY="264" width="64" height="44">
+  <content textType="body" fontSize="32" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left" verticalAlign="top"><p>02</p></content>
+</shape>
+<shape type="text" topLeftX="126" topLeftY="262" width="560" height="28">
+  <content textType="body" fontSize="17" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>审计合规与税务基础</p></content>
+</shape>
+<shape type="text" topLeftX="126" topLeftY="294" width="560" height="52">
+  <content textType="body" fontSize="11.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.5">
+    <p>5月入职后接手2025年度审计后续：5—6月补资料、回复问询，7月后收尾，30笔调整入账；税费清缴与台账管理到位，各税种按期申报，无逾期漏报。</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="696" topLeftY="254" width="208" height="48">
+  <content textType="body" fontSize="22" bold="true" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="right" verticalAlign="top"><p>30<span fontSize="14" fontFamily="Microsoft YaHei"> 笔</span></p></content>
+</shape>
+<shape type="text" topLeftX="696" topLeftY="303" width="208" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(90,104,128,1)" fontFamily="Microsoft YaHei" textAlign="right"><p>审计调整入账（5—7月）</p></content>
+</shape>
+<line startX="56" startY="358" endX="904" endY="358"><border color="rgba(214,224,240,1)" width="1"/></line>
+<shape type="text" topLeftX="56" topLeftY="370" width="64" height="44">
+  <content textType="body" fontSize="32" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left" verticalAlign="top"><p>03</p></content>
+</shape>
+<shape type="text" topLeftX="126" topLeftY="368" width="560" height="28">
+  <content textType="body" fontSize="17" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>科目体系与账套落地</p></content>
+</shape>
+<shape type="text" topLeftX="126" topLeftY="400" width="560" height="52">
+  <content textType="body" fontSize="11.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.5">
+    <p>9月完成会计科目与三表勾稽设计；12月建成2024—2026三年度账套，258个科目、877张凭证、3,798条分录，2025年与源TB零差异。</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="716" topLeftY="360" width="188" height="48">
+  <content textType="body" fontSize="28" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="right" verticalAlign="top"><p>3,798<span fontSize="14" fontFamily="Microsoft YaHei"> 条</span></p></content>
+</shape>
+<shape type="text" topLeftX="716" topLeftY="409" width="188" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(90,104,128,1)" fontFamily="Microsoft YaHei" textAlign="right"><p>2025年账套分录规模</p></content>
+</shape>
+<line startX="56" startY="464" endX="904" endY="464"><border color="rgba(214,224,240,1)" width="1"/></line>
+<shape type="rect" topLeftX="56" topLeftY="474" width="848" height="30">
+  <fill><fillColor color="rgba(244,247,252,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="68" topLeftY="478" width="828" height="22">
+  <content textType="body" fontSize="10" color="rgba(60,74,98,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="middle">
+    <p><span bold="true" color="rgba(3,52,170,1)">岗位定位：</span>泰国子公司财务岗（2026年5月18日入职台州，7月12日赴泰），除出纳外全盘账务，直接对接事务所、母公司财务及内部采购生产。</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="506" width="780" height="18">
+  <content textType="caption" fontSize="8.5" color="rgba(120,132,152,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>数据口径：2026年11月财务报表（未审）、2025年度审计报告、2025年度序时账。</p></content>
+</shape>
+<shape type="text" topLeftX="860" topLeftY="506" width="44" height="18">
+  <content textType="caption" fontSize="9" color="rgba(120,132,152,1)" fontFamily="Arial" textAlign="right"><p>07</p></content>
+</shape>

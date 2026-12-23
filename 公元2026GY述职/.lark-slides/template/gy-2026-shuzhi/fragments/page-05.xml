@@ -1,0 +1,111 @@
+<shape type="rect" topLeftX="56" topLeftY="129" width="48" height="4">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="92" width="780" height="34">
+  <content textType="title" fontSize="24" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.1" verticalAlign="top">
+    <p>报表交付：7期28份报表及附注，按期率100%</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="742" topLeftY="100" width="162" height="20">
+  <content textType="caption" fontSize="10.5" color="rgba(90,104,128,1)" fontFamily="Arial" textAlign="right" letterSpacing="1.2">
+    <p>01 · 报表交付</p>
+  </content>
+</shape>
+<line startX="56" startY="150" endX="238" endY="150"><border color="rgba(3,52,170,1)" width="2"/></line>
+<line startX="270" startY="150" endX="452" endY="150"><border color="rgba(3,52,170,1)" width="2"/></line>
+<line startX="484" startY="150" endX="666" endY="150"><border color="rgba(3,52,170,1)" width="2"/></line>
+<line startX="698" startY="150" endX="880" endY="150"><border color="rgba(3,52,170,1)" width="2"/></line>
+<shape type="text" topLeftX="56" topLeftY="154" width="200" height="54">
+  <content textType="body" fontSize="32" bold="true" color="rgba(10,26,74,1)" fontFamily="Arial" textAlign="left" verticalAlign="middle"><p>7<span fontSize="15" fontFamily="Microsoft YaHei"> 期</span></p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="210" width="200" height="18">
+  <content textType="caption" fontSize="10.5" bold="true" color="rgba(60,74,98,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>月度财务报表</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="228" width="200" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>5—11月连续编报</p></content>
+</shape>
+<shape type="text" topLeftX="270" topLeftY="154" width="200" height="54">
+  <content textType="body" fontSize="32" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="middle"><p>28<span fontSize="15" fontFamily="Microsoft YaHei"> 份</span></p></content>
+</shape>
+<shape type="text" topLeftX="270" topLeftY="210" width="200" height="18">
+  <content textType="caption" fontSize="10.5" bold="true" color="rgba(60,74,98,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>报表及附注</p></content>
+</shape>
+<shape type="text" topLeftX="270" topLeftY="228" width="200" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>7期 × 4类，当期出具</p></content>
+</shape>
+<shape type="text" topLeftX="484" topLeftY="154" width="200" height="54">
+  <content textType="body" fontSize="32" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="middle"><p>4<span fontSize="15" fontFamily="Microsoft YaHei"> 类</span></p></content>
+</shape>
+<shape type="text" topLeftX="484" topLeftY="210" width="200" height="18">
+  <content textType="caption" fontSize="10.5" bold="true" color="rgba(60,74,98,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>每期固定交付</p></content>
+</shape>
+<shape type="text" topLeftX="484" topLeftY="228" width="200" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>资产负债表·利润表·现金流量表·附注</p></content>
+</shape>
+<shape type="text" topLeftX="698" topLeftY="154" width="200" height="54">
+  <content textType="body" fontSize="32" bold="true" color="rgba(10,26,74,1)" fontFamily="Arial" textAlign="left" verticalAlign="middle"><p>100%</p></content>
+</shape>
+<shape type="text" topLeftX="698" topLeftY="210" width="200" height="18">
+  <content textType="caption" fontSize="10.5" bold="true" color="rgba(60,74,98,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>按期交付率</p></content>
+</shape>
+<shape type="text" topLeftX="698" topLeftY="228" width="200" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>0 逾期</p></content>
+</shape>
+<table topLeftX="56" topLeftY="266" width="848" height="190">
+  <colgroup>
+    <col width="230"/>
+    <col width="96"/>
+    <col width="110"/>
+    <col width="412"/>
+  </colgroup>
+  <tr height="30">
+    <td><fill><fillColor color="rgba(3,52,170,1)"/></fill><content textType="body" fontSize="10.5" bold="true" color="rgba(255,255,255,1)" textAlign="center"><p>交付物</p></content></td>
+    <td><fill><fillColor color="rgba(3,52,170,1)"/></fill><content textType="body" fontSize="10.5" bold="true" color="rgba(255,255,255,1)" textAlign="center"><p>频次</p></content></td>
+    <td><fill><fillColor color="rgba(3,52,170,1)"/></fill><content textType="body" fontSize="10.5" bold="true" color="rgba(255,255,255,1)" textAlign="center"><p>数量</p></content></td>
+    <td><fill><fillColor color="rgba(3,52,170,1)"/></fill><content textType="body" fontSize="10.5" bold="true" color="rgba(255,255,255,1)" textAlign="center"><p>接收方 / 用途</p></content></td>
+  </tr>
+  <tr height="32">
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="left"><p>月度资产负债表</p></content></td>
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="center"><p>每月</p></content></td>
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" bold="true" color="rgba(3,52,170,1)" textAlign="center"><p>7期</p></content></td>
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="left"><p>报送方主管、母公司财务</p></content></td>
+  </tr>
+  <tr height="32">
+    <td><fill><fillColor color="rgba(244,247,252,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="left"><p>月度利润表</p></content></td>
+    <td><fill><fillColor color="rgba(244,247,252,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="center"><p>每月</p></content></td>
+    <td><fill><fillColor color="rgba(244,247,252,1)"/></fill><content textType="body" fontSize="10.5" bold="true" color="rgba(3,52,170,1)" textAlign="center"><p>7期</p></content></td>
+    <td><fill><fillColor color="rgba(244,247,252,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="left"><p>报送方主管、母公司财务</p></content></td>
+  </tr>
+  <tr height="32">
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="left"><p>月度现金流量表</p></content></td>
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="center"><p>每月</p></content></td>
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" bold="true" color="rgba(3,52,170,1)" textAlign="center"><p>7期</p></content></td>
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="left"><p>报送方主管、母公司财务</p></content></td>
+  </tr>
+  <tr height="32">
+    <td><fill><fillColor color="rgba(244,247,252,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="left"><p>财务报表附注</p></content></td>
+    <td><fill><fillColor color="rgba(244,247,252,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="center"><p>随月报</p></content></td>
+    <td><fill><fillColor color="rgba(244,247,252,1)"/></fill><content textType="body" fontSize="10.5" bold="true" color="rgba(3,52,170,1)" textAlign="center"><p>7期</p></content></td>
+    <td><fill><fillColor color="rgba(244,247,252,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="left"><p>随表出具，报送方主管、母公司财务</p></content></td>
+  </tr>
+  <tr height="32">
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="left"><p>年度报表支撑（账套＋审计调整）</p></content></td>
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="center"><p>一次性</p></content></td>
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" bold="true" color="rgba(3,52,170,1)" textAlign="center"><p>3套／30笔</p></content></td>
+    <td><fill><fillColor color="rgba(255,255,255,1)"/></fill><content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" textAlign="left"><p>2024—2026三年度账套；审计调整入账</p></content></td>
+  </tr>
+</table>
+<shape type="rect" topLeftX="56" topLeftY="464" width="848" height="30">
+  <fill><fillColor color="rgba(232,240,255,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="68" topLeftY="468" width="828" height="22">
+  <content textType="body" fontSize="10.5" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="middle">
+    <p><span bold="true" color="rgba(3,52,170,1)">日常台账与报表：</span>泰国GY应付账款台账（出纳登记供应部票据、财务复核）｜月度产值表（每月出具，供蔡总查看当月生产产值）。</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="506" width="790" height="18">
+  <content textType="caption" fontSize="8.5" color="rgba(120,132,152,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>口径：2026年5—11月（5月18日入职后）；12月报表按结账日出具，未计入7期；报表数据未经审计。</p></content>
+</shape>
+<shape type="text" topLeftX="860" topLeftY="506" width="44" height="18">
+  <content textType="caption" fontSize="9" color="rgba(120,132,152,1)" fontFamily="Arial" textAlign="right"><p>05</p></content>
+</shape>

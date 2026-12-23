@@ -1,0 +1,94 @@
+<shape type="rect" topLeftX="56" topLeftY="129" width="48" height="4">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="92" width="790" height="34">
+  <content textType="title" fontSize="24" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.1" verticalAlign="top">
+    <p>复盘四个差距，2027年把准则切换和经营支撑一起补齐</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="742" topLeftY="100" width="162" height="20">
+  <content textType="caption" fontSize="10.5" color="rgba(90,104,128,1)" fontFamily="Arial" textAlign="right" letterSpacing="1.2"><p>05 · 复盘与规划</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="152" width="390" height="24">
+  <content textType="body" fontSize="14" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>复盘反思｜四个差距</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="186" width="34" height="24">
+  <content textType="body" fontSize="16" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left"><p>01</p></content>
+</shape>
+<shape type="text" topLeftX="92" topLeftY="184" width="360" height="22">
+  <content textType="body" fontSize="12" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>经营支撑偏少</p></content>
+</shape>
+<shape type="text" topLeftX="92" topLeftY="208" width="360" height="40">
+  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.45"><p>目前以核算报表为主，面向管理层的经营分析与决策支持不足。</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="262" width="34" height="24">
+  <content textType="body" fontSize="16" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left"><p>02</p></content>
+</shape>
+<shape type="text" topLeftX="92" topLeftY="260" width="360" height="22">
+  <content textType="body" fontSize="12" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>月度报表模块缺失</p></content>
+</shape>
+<shape type="text" topLeftX="92" topLeftY="284" width="360" height="40">
+  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.45"><p>现有账套为年度数据底座，月结仍需手工汇总，报表时效未达标。</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="338" width="34" height="24">
+  <content textType="body" fontSize="16" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left"><p>03</p></content>
+</shape>
+<shape type="text" topLeftX="92" topLeftY="336" width="360" height="22">
+  <content textType="body" fontSize="12" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>准则映射未闭环</p></content>
+</shape>
+<shape type="text" topLeftX="92" topLeftY="360" width="360" height="52">
+  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.45"><p>258个中国科目尚未全部落到CAS报表行项目，差异清单未确认。</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="420" width="34" height="24">
+  <content textType="body" fontSize="16" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left"><p>04</p></content>
+</shape>
+<shape type="text" topLeftX="92" topLeftY="418" width="360" height="22">
+  <content textType="body" fontSize="12" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>基础档案与单岗风险</p></content>
+</shape>
+<shape type="text" topLeftX="92" topLeftY="442" width="360" height="24">
+  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.45"><p>档案待补、54.45泰铢差异待追溯；关键判断集中1人。</p></content>
+</shape>
+<line startX="468" startY="152" endX="468" endY="452"><border color="rgba(214,224,240,1)" width="1"/></line>
+<shape type="text" topLeftX="488" topLeftY="152" width="416" height="24">
+  <content textType="body" fontSize="14" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>次年规划｜2027年四项硬任务</p></content>
+</shape>
+<shape type="rect" topLeftX="488" topLeftY="186" width="76" height="28">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+  <content textType="caption" fontSize="10.5" bold="true" color="rgba(255,255,255,1)" fontFamily="Arial" textAlign="center" verticalAlign="middle"><p>2027 Q1</p></content>
+</shape>
+<shape type="text" topLeftX="578" topLeftY="186" width="326" height="40">
+  <content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.4"><p>完成差异清单与科目映射（报母公司确认）；完成进项增值税退税资料复核。</p></content>
+</shape>
+<shape type="rect" topLeftX="488" topLeftY="246" width="76" height="28">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+  <content textType="caption" fontSize="10.5" bold="true" color="rgba(255,255,255,1)" fontFamily="Arial" textAlign="center" verticalAlign="middle"><p>2027 Q2</p></content>
+</shape>
+<shape type="text" topLeftX="578" topLeftY="246" width="326" height="40">
+  <content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.4"><p>上线月度报表模块与CADJ调整模板；按月向管理层输出经营简报。</p></content>
+</shape>
+<shape type="rect" topLeftX="488" topLeftY="306" width="76" height="28">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+  <content textType="caption" fontSize="10.5" bold="true" color="rgba(255,255,255,1)" fontFamily="Arial" textAlign="center" verticalAlign="middle"><p>2027 Q3-4</p></content>
+</shape>
+<shape type="text" topLeftX="578" topLeftY="306" width="326" height="40">
+  <content textType="body" fontSize="10.5" color="rgba(31,41,64,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.4"><p>与法定账并行试运行、逐月对账；简单流程事项交给出纳，形成《岗位交接包》。</p></content>
+</shape>
+<shape type="rect" topLeftX="488" topLeftY="366" width="76" height="28">
+  <fill><fillColor color="rgba(10,26,74,1)"/></fill>
+  <content textType="caption" fontSize="9.5" bold="true" color="rgba(255,255,255,1)" fontFamily="Arial" textAlign="center" verticalAlign="middle"><p>2028.1.1</p></content>
+</shape>
+<shape type="text" topLeftX="578" topLeftY="366" width="326" height="40">
+  <content textType="body" fontSize="10.5" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.4"><p>单账正式切换，桥表转为2028年期初数。</p></content>
+</shape>
+<shape type="rect" topLeftX="488" topLeftY="410" width="416" height="42">
+  <fill><fillColor color="rgba(244,247,252,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="500" topLeftY="414" width="396" height="34">
+  <content textType="caption" fontSize="9.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="middle" lineSpacing="multiple:1.4"><p><span bold="true" color="rgba(3,52,170,1)">保障措施：</span>2027年起每月10日前完成月结；差异清单双人复核；关键调整留痕至凭证号。</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="506" width="780" height="18">
+  <content textType="caption" fontSize="8.5" color="rgba(120,132,152,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>注：2028年1月1日为集团要求的CAS单账切换时点；2027年为并行试运行年。</p></content>
+</shape>
+<shape type="text" topLeftX="860" topLeftY="506" width="44" height="18">
+  <content textType="caption" fontSize="9" color="rgba(120,132,152,1)" fontFamily="Arial" textAlign="right"><p>15</p></content>
+</shape>

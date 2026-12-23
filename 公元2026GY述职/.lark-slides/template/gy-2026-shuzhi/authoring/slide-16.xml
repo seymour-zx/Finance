@@ -1,0 +1,333 @@
+<slide xmlns="https://www.larkoffice.com/sml/2.0">
+    <style>
+      <fill>
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <img src="Z3pNbpkJYof37ixHhOAci51WnKd" width="960" height="539.8313385826772" topLeftX="0" topLeftY="0.08433070866141179">
+        <crop leftOffset="0" rightOffset="0" topOffset="0" bottomOffset="0"/>
+      </img>
+      <shape width="563.1797637795275" height="76.59779527559056" topLeftX="198.41015748031498" topLeftY="219.84472440944882" path="M459.155,12.6558 C453.6046,12.7202 449.239,14.961 446.0583,19.3781 C442.8777,23.7952 441.2561,30.002 441.1938,37.9984 C441.2561,45.9721 442.8776,52.2496 446.0583,56.8309 C449.239,61.4122 453.6046,63.7486 459.155,63.84 C464.7057,63.7486 469.0712,61.4122 472.2518,56.8309 C475.4324,52.2496 477.0539,45.9721 477.1161,37.9984 C477.0539,30.002 475.4324,23.7952 472.2518,19.3781 C469.0712,14.961 464.7057,12.7202 459.155,12.6558 Z M166.4224,12.5561 C165.4687,16.6183 164.4591,20.6931 163.3931,24.7802 C162.3273,28.8674 161.2427,32.8423 160.1394,36.705 L157.9454,44.7878 L175.4979,44.7878 L173.3039,36.705 C172.1673,32.8361 171.0745,28.8487 170.0252,24.7428 C168.976,20.6369 167.908,16.5747 166.8213,12.5561 Z M505.9357,1.3965 L520.6862,1.3965 L520.6862,43.2915 C520.7257,50.8683 521.9691,56.2133 524.4161,59.3263 C526.8631,62.4394 530.2769,63.9439 534.6574,63.84 C539.0983,63.9439 542.591,62.4394 545.1358,59.3263 C547.6806,56.2133 548.9779,50.8683 549.0278,43.2915 L549.0278,1.3965 L563.1798,1.3965 L563.1798,41.9948 C563.1199,54.1709 560.6234,63.0047 555.6903,68.4961 C550.7571,73.9876 543.7461,76.6873 534.6574,76.5956 C525.6042,76.6873 518.5725,73.9876 513.5624,68.4961 C508.5524,63.0047 506.0101,54.1709 505.9357,41.9948 Z M364.659,1.3965 L380.3198,1.3965 L387.7005,19.3484 C388.7387,22.0745 389.7769,24.7756 390.815,27.4517 C391.8533,30.128 392.9413,32.8789 394.0791,35.7046 L394.4778,35.7046 C395.6239,32.8789 396.7452,30.128 397.8416,27.4517 C398.9379,24.7756 400.0093,22.0745 401.0558,19.3484 L408.4368,1.3965 L423.7983,1.3965 L401.554,48.1713 L401.554,75.1991 L386.8035,75.1991 L386.8035,48.1713 Z M282.8347,1.3965 L297.5853,1.3965 L297.5853,33.4108 L297.8846,33.4108 L322.3233,1.3965 L338.5825,1.3965 L316.0391,30.4188 L342.5725,75.1991 L326.3133,75.1991 L307.261,42.0876 L297.5853,54.4546 L297.5853,75.1991 L282.8347,75.1991 Z M207.8348,1.3965 L222.885,1.3965 L244.3408,40.698 L251.7235,56.658 L252.2218,56.658 C251.7941,52.7452 251.3788,48.5261 250.9761,44.0007 C250.5732,39.4753 250.3573,35.0785 250.3283,30.8103 L250.3283,1.3965 L264.2808,1.3965 L264.2808,75.1991 L249.3305,75.1991 L227.9745,35.698 L220.4917,19.8378 L219.9933,19.8378 C220.3732,23.8713 220.7594,28.0984 221.1519,32.5191 C221.5443,36.9398 221.7561,41.2929 221.7873,45.5783 L221.7873,75.1991 L207.8348,75.1991 Z M158.2446,1.3965 L175.5976,1.3965 L199.3338,75.1991 L183.8753,75.1991 L178.6893,56.2465 L154.754,56.2465 L149.568,75.1991 L134.6085,75.1991 Z M68.3348,1.3965 L83.0853,1.3965 L83.0853,30.4238 L111.0278,30.4238 L111.0278,1.3965 L125.6786,1.3965 L125.6786,75.1991 L111.0278,75.1991 L111.0278,43.2791 L83.0853,43.2791 L83.0853,75.1991 L68.3348,75.1991 Z M0,1.3965 L56.4461,1.3965 L56.4461,13.6533 L35.4986,13.6533 L35.4986,75.1991 L20.748,75.1991 L20.748,13.6533 L0,13.6533 Z M459.155,0 C469.0862,0.0866 477.0325,3.4265 482.9939,10.0195 C488.9554,16.6126 492.0128,25.9389 492.166,37.9984 C492.0128,50.083 488.9554,59.5091 482.9939,66.2767 C477.0325,73.0443 469.0862,76.4839 459.155,76.5956 C449.2239,76.4839 441.2776,73.0443 435.3161,66.2767 C429.3546,59.5091 426.2972,50.083 426.144,37.9984 C426.2972,25.8952 429.3546,16.5565 435.3161,9.9821 C441.2776,3.4078 449.2239,0.0804 459.155,0 Z" type="custom">
+        <fill>
+          <fillColor color="rgba(255, 255, 255, 1)"/>
+        </fill>
+        <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+          <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="100" fontFamily="Microsoft YaHei" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+        </content>
+      </shape>
+      <shape width="4.51244094488189" height="7.296850393700788" topLeftX="449.24456692913384" topLeftY="493.4085826771653" path="M0,7.2969 L0,0 L4.3239,0 L4.3239,1.1985 L1.3793,1.1985 L1.3793,2.9653 L4.1121,2.9653 L4.1121,4.1121 L1.3793,4.1121 L1.3793,6.0881 L4.5124,6.0881 L4.5124,7.2969 L0,7.2969 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="5.76" height="7.296850393700788" topLeftX="455.05110236220474" topLeftY="493.4085826771653" path="M1.3767,4.5409 L1.3767,7.2969 L0,7.2969 L0,0 L2.2705,0 C4.2671,0 5.0781,0.5992 5.0781,2.2601 C5.0781,3.469 4.6365,4.1224 3.6678,4.3833 L5.7601,7.2969 L4.1406,7.2969 L2.3221,4.5409 L1.3767,4.5409 Z M2.0819,1.1132 L1.3767,1.1132 L1.3767,3.4896 L2.0819,3.4896 C3.2907,3.4896 3.7014,3.2907 3.7014,2.2601 C3.7014,1.3225 3.2907,1.1132 2.0819,1.1132 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="7.296850393700788" height="7.296850393700788" topLeftX="460.8757480314961" topLeftY="493.4085826771653" path="M1.4206,7.2969 L0,7.2969 L2.7328,0 L4.5848,0 L7.2969,7.2969 L5.835,7.2969 L5.1608,5.3623 L2.1103,5.3623 L1.4206,7.2969 Z M3.5877,1.2295 L2.5261,4.2051 L4.7553,4.2051 L3.7143,1.2295 L3.5877,1.2295 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="5.235669291338582" height="7.506062992125984" topLeftX="471.50984251968504" topLeftY="493.30267716535434" path="M0.8937,0.8731 C1.493,0.2945 2.3557,0 3.4793,0 C4.1302,0 4.6881,0.0749 5.1505,0.2324 L5.1505,1.4413 C4.6674,1.2734 4.1406,1.1882 3.5619,1.1882 C2.0999,1.1882 1.4697,1.8287 1.4697,3.7428 C1.4697,5.7626 2.069,6.2973 3.5102,6.2973 C4.1302,6.2973 4.7087,6.2017 5.2357,6.0131 L5.2357,7.2013 C4.7191,7.4002 4.1198,7.5061 3.4586,7.5061 C1.2398,7.4854 0.0206,6.7287 0,3.7531 C0,2.4073 0.2945,1.4491 0.8937,0.8731 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="6.509055118110236" height="7.506062992125984" topLeftX="477.7555118110236" topLeftY="493.30267716535434" path="M3.2597,0 C5.4269,0 6.5091,0.8524 6.5091,3.7531 C6.4781,6.6873 5.4578,7.4854 3.2597,7.5061 C1.0513,7.4854 0.031,6.6847 0,3.7531 C0,0.8498 1.0823,0 3.2597,0 Z M3.2597,1.1339 C1.7668,1.1753 1.4517,1.8081 1.4413,3.7531 C1.462,5.7394 1.7565,6.3076 3.2597,6.3516 C4.763,6.3102 5.0368,5.742 5.0678,3.7531 C5.0472,1.7977 4.7424,1.1779 3.2597,1.1339 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="1.6840944881889763" height="1.6840944881889763" topLeftX="485.1892913385827" topLeftY="499.0859842519685" path="M0.8317,0 C1.5472,0 1.6841,0.0956 1.6841,0.842 C1.6841,1.5679 1.5472,1.6841 0.8317,1.6841 C0.1162,1.6841 0,1.5782 0,0.842 C0,0.093 0.1162,0 0.8317,0 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="2.2161417322834644" height="2.9962204724409447" topLeftX="488.0435433070866" topLeftY="499.13763779527557" path="M2.2162,0 C2.2162,0.421 2.0896,0.9247 1.8494,1.5239 C1.6066,2.1128 1.3457,2.6062 1.0616,2.9962 L0,2.9962 C0.2635,2.5546 0.483,2.0509 0.6742,1.4826 C0.8627,0.904 0.9583,0.4107 0.9583,0 L2.2162,0 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="4.372913385826772" height="7.296850393700788" topLeftX="491.8895275590551" topLeftY="493.4085826771653" path="M0,7.2969 L0,0 L1.3767,0 L1.3767,6.0881 L4.373,6.0881 L4.373,7.2969 L0,7.2969 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="5.341574803149606" height="7.296850393700788" topLeftX="495.9396850393701" topLeftY="493.4085826771653" path="M3.3527,7.2969 L1.976,7.2969 L1.976,1.2088 L0,1.2088 L0,0 L5.3416,0 L5.3416,1.2088 L3.3553,1.2088 L3.3553,7.2969 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="5.909842519685039" height="7.296850393700788" topLeftX="502.23692913385827" topLeftY="493.4085826771653" path="M4.9955,6.4755 C4.3859,7.0231 3.5128,7.2969 2.366,7.2969 L0,7.2969 L0,0 L2.366,0 C4.6571,0.0206 5.8685,0.6845 5.9098,3.6498 C5.9098,4.9826 5.605,5.9176 4.9955,6.4755 Z M2.304,1.165 L1.3793,1.165 L1.3793,6.1061 L2.304,6.1061 C3.7557,6.1061 4.4918,5.5276 4.4918,3.6446 C4.4892,1.6712 3.7428,1.165 2.304,1.165 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="1.6840944881889763" height="1.6840944881889763" topLeftX="509.07149606299214" topLeftY="499.0859842519685" path="M0.8317,0 C1.5472,0 1.6841,0.0956 1.6841,0.842 C1.6841,1.5679 1.5472,1.6841 0.8317,1.6841 C0.1162,1.6841 0,1.5782 0,0.842 C0.0026,0.093 0.1162,0 0.8317,0 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+      
+      <shape width="7.178031496062992" height="7.296850393700788" topLeftX="386.49629921259844" topLeftY="469.4411811023622" path="M7.1781,0 L3.6575,0 L0,7.2969 L3.5671,7.2969 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="12.891574803149606" height="7.296850393700788" topLeftX="394.9477952755906" topLeftY="469.4411811023622" path="M10.5566,4.949 L8.1312,0 L5.7704,0 L4.608,0 L1.1727,0 L0,2.348 L5.7704,2.348 L8.1648,7.2969 L8.1957,7.2969 L11.7293,7.2969 L12.8917,7.2969 L11.7164,4.949 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="12.91228346456693" height="9.389055118110237" topLeftX="387.718031496063" topLeftY="476.65023622047244" path="M4.7269,7.0412 L8.2165,0 L4.6958,0 L0,9.3891 L2.9343,9.3891 L3.5645,9.3891 L12.9123,9.3891 L11.7396,7.0412 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="7.069606299212598" height="7.041181102362205" topLeftX="399.56102362204723" topLeftY="478.99818897637795" path="M0,0 L3.5051,7.0412 L7.0696,7.0412 L3.5231,0 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="21.16488188976378" height="11.607874015748031" topLeftX="409.71212598425194" topLeftY="474.4133858267717" path="M0.0181,2.348 L5.8143,2.348 L2.3789,9.2574 L1.1727,9.2574 L0,11.6054 L1.2062,11.6054 L4.6442,11.6054 L4.7708,11.6054 L9.3349,2.348 L12.047,2.348 L12.047,11.6079 L12.1426,11.6079 L15.5676,11.6079 L21.1649,11.6079 L21.1572,9.26 L15.5676,9.26 L15.5676,2.348 L21.1649,2.348 L21.1649,0 L0.0181,0 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="16.450944881889765" height="2.3478740157480313" topLeftX="412.0781102362205" topLeftY="469.4411811023622" type="rect">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+          
+          <shape width="6.563307086614174" height="6.015748031496063" topLeftX="464.2051968503937" topLeftY="469.90866141732283" path="M3.5981,6.0157 L6.5633,0 L2.9988,0 L0,6.0157 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="6.798346456692913" height="6.483228346456693" topLeftX="471.8895275590551" topLeftY="469.4411811023622" path="M0,0 L3.2003,6.4833 L6.7984,6.4833 L3.5568,0 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="7.844488188976378" height="16.59818897637795" topLeftX="457.3111811023622" topLeftY="469.4411811023622" path="M7.8445,0 L7.7876,0 L4.0476,0 L0,6.8423 L2.2963,6.8423 L2.2963,16.5982 L5.6335,16.5982 L5.6335,5.2383 L5.1117,5.2383 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="13.746535433070866" height="9.321968503937008" topLeftX="464.0966929133858" topLeftY="476.71740157480315" path="M1.0591,2.4409 L3.4406,2.4409 L0,9.322 L3.6007,9.322 L7.0102,2.4409 L10.4172,2.4409 L10.4172,6.956 L9.2471,6.956 L8.0615,9.322 L10.4172,9.322 L11.9256,9.322 L13.7466,9.322 L13.7466,2.4409 L13.7466,1.418 L13.7466,0 L1.0591,0 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+          
+          <shape width="5.4862204724409445" height="16.59818897637795" topLeftX="438.1481102362205" topLeftY="469.4411811023622" path="M1.9294,14.2322 L1.183,14.2322 L0,16.5982 L1.9294,16.5982 L3.8616,16.5982 L5.4862,16.5982 L5.4862,0 L1.9294,0 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="10.82007874015748" height="6.4703149606299215" topLeftX="444.1922834645669" topLeftY="469.4411811023622" path="M9.6991,4.1043 L9.198,0 L7.0567,0 L5.6413,0 L4.3498,0 L0.9454,0 L0.793,0 L0,6.4704 L3.6032,6.4704 L4.1043,2.118 L5.8866,2.118 L6.3903,6.4704 L6.956,6.4704 L9.9909,6.4704 L10.8201,6.4704 L10.2183,4.1043 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="10.706377952755906" height="9.321968503937008" topLeftX="444.30590551181103" topLeftY="476.71740157480315" path="M0,2.4409 L6.3851,2.4409 L5.2176,3.7737 L4.528,3.0505 L0.2092,3.0505 L3.1409,6.1398 L0.3487,9.322 L4.7062,9.322 L5.401,8.5264 L6.1578,9.322 L10.5127,9.322 L7.4777,6.1423 L10.7065,2.4409 L10.7065,0 L0,0 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+            <shape width="6.441889763779527" height="16.59818897637795" topLeftX="433.63566929133856" topLeftY="469.4411811023622" path="M6.442,10.4172 L6.442,8.2991 L3.5568,8.2991 L3.5568,6.2663 L6.442,6.2663 L6.442,4.1509 L3.5568,4.1509 L3.5568,2.118 L6.442,2.118 L6.442,0 L3.5568,0 L2.2394,0 L0,0 L0,16.5982 L3.5568,16.5982 L3.5568,10.4172 Z" type="custom">
+              <fill>
+                <fillColor color="rgba(255, 255, 255, 1)"/>
+              </fill>
+              <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+                <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+              </content>
+            </shape>
+          
+        
+        <shape width="7.108346456692914" height="7.108346456692914" topLeftX="528.4955118110237" topLeftY="469.45409448818896" path="M7.1083,0 L3.5542,0 L0,7.1083 L3.5981,7.1083 Z" type="custom">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+          <shape width="13.031102362204724" height="7.108346456692914" topLeftX="536.7894488188977" topLeftY="469.45409448818896" path="M10.6754,4.7398 L8.3043,0 L5.9228,0 L4.7501,0 L1.183,0 L0,2.3686 L5.9202,2.3686 L8.2604,7.1083 L8.2913,7.1083 L11.8584,7.1083 L13.0311,7.1083 L11.8455,4.7398 Z" type="custom">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+          <shape width="13.031102362204724" height="9.476929133858267" topLeftX="529.6810236220473" topLeftY="476.56244094488187" path="M4.7708,7.1083 L8.2913,0 L4.7372,0 L0,9.4769 L2.9601,9.4769 L3.5981,9.4769 L13.0311,9.4769 L11.8455,7.1083 Z" type="custom">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+          <shape width="7.136692913385827" height="7.108346456692914" topLeftX="541.5266141732284" topLeftY="478.9310236220472" path="M0,0 L3.5361,7.1083 L7.1368,7.1083 L3.5542,0 Z" type="custom">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+        
+        <shape width="9.156614173228347" height="16.58527559055118" topLeftX="504.76307086614173" topLeftY="469.4411811023622" path="M8.622,0 L6.4936,0 L5.8324,0 L2.3454,0 L2.3454,0.0129 L0,0.0129 L0,16.5853 L2.9962,16.5853 L2.9962,2.3635 L5.166,2.3635 L3.3217,8.888 L5.7652,8.888 L3.815,15.6606 L6.6486,15.6606 L9.1567,6.7958 L6.7339,6.7958 Z" type="custom">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+          <shape width="11.868740157480316" height="16.543937007874014" topLeftX="514.3200787401574" topLeftY="469.49543307086617" path="M10.864,0 L2.1465,0 L2.1465,0 L0,0 L0,16.5439 L2.0044,16.5439 L3.5542,16.5439 L5.866,16.5439 L4.6829,14.178 L3.5542,14.178 L3.5542,8.1235 L4.094,8.1235 L7.6224,16.5439 L10.9131,16.5439 L10.9131,16.5439 L11.7965,16.5439 L11.2385,14.178 L10.492,14.178 L9.8489,12.778 L11.8249,12.2536 L11.8249,9.526 L8.7434,10.3681 L7.7154,8.1235 L8.3146,8.1235 L10.8691,8.1235 L11.8688,8.1235 L11.8688,0 L10.864,0 L10.864,0 Z M8.3094,3.2752 L3.5542,3.2752 L3.5542,2.1128 L8.312,2.1128 L8.312,3.2752 Z M3.5542,6.0106 L3.5542,4.8483 L8.312,4.8483 L8.312,6.0106 L3.5542,6.0106 Z" type="custom">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+        
+        <shape width="21.32244094488189" height="16.57748031496063" topLeftX="481.0668503937008" topLeftY="469.4644094488189" path="M8.6375,0 L5.0781,0 L4.6391,0.8808 L0,0.8808 L0,2.9962 L3.5877,2.9962 L0,10.1976 L3.5981,10.1976 L4.0527,9.278 L4.0527,16.5776 L7.6069,16.5776 L7.6069,12.9924 L16.0765,12.9924 L16.0765,14.2116 L14.909,14.2116 L13.7259,16.5776 L16.0765,16.5776 L17.5875,16.5776 L19.628,16.5776 L19.628,12.9924 L19.628,10.8769 L19.628,9.557 L19.628,7.4442 L19.628,6.1243 L19.628,4.0113 L6.6538,4.0113 L7.1548,2.9962 L21.3224,2.9962 L21.3224,0.8808 L8.1983,0.8808 L8.6375,0 Z M16.0791,10.8769 L7.6094,10.8769 L7.6094,9.557 L16.0791,9.557 L16.0791,10.8769 Z M16.0791,6.1217 L16.0791,7.4416 L7.6094,7.4416 L7.6094,6.1217 L16.0791,6.1217 Z" type="custom">
+          <fill>
+            <fillColor color="rgba(255, 255, 255, 1)"/>
+          </fill>
+          <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+            <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+          </content>
+        </shape>
+        <shape width="21.340551181102363" height="16.59818897637795" topLeftX="552.1633070866142" topLeftY="469.4411811023622" path="M21.3406,0 L0,0 L0,2.3635 L17.4739,2.3635 L17.4739,14.2322 L16.3347,14.2322 L15.1517,16.5982 L17.4739,16.5982 L19.0133,16.5982 L21.3406,16.5982 L21.3406,2.3635 L21.3406,2.3635 Z" type="custom">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+          <shape width="14.361338582677165" height="2.3633858267716534" topLeftX="552.9537007874015" topLeftY="472.7344881889764" type="rect">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+          <shape width="14.361338582677165" height="2.1154330708661417" topLeftX="552.9537007874015" topLeftY="476.02771653543306" type="rect">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+          <shape width="14.361338582677165" height="2.1128346456692912" topLeftX="552.9537007874015" topLeftY="482.4232283464567" type="rect">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+          <shape width="3.866692913385827" height="4.27992125984252" topLeftX="552.9717322834646" topLeftY="478.1432283464567" type="rect">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+          <shape width="3.866692913385827" height="4.27992125984252" topLeftX="563.4483464566929" topLeftY="478.1432283464567" type="rect">
+            <fill>
+              <fillColor color="rgba(255, 255, 255, 1)"/>
+            </fill>
+            <content verticalAlign="top" paddingTop="3.6" paddingBottom="3.6" paddingLeft="7.2" paddingRight="7.2" fontSize="16" fontFamily="思源黑体" color="rgba(31, 35, 41, 1)" textAlign="left">
+              <p textAlign="left" lineSpacing="multiple:1.2" defaultTabSize="72"><span color="rgba(0, 0, 0, 1)" fontSize="18" fontFamily="Arial" bold="false" italic="false" strikethrough="false" underline="false"> </span></p>
+            </content>
+          </shape>
+        
+      
+    </data>
+  </slide>

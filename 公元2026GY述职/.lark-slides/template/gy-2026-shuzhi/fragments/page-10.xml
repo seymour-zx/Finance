@@ -1,0 +1,82 @@
+<shape type="rect" topLeftX="56" topLeftY="129" width="48" height="4">
+  <fill><fillColor color="rgba(3,52,170,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="92" width="790" height="34">
+  <content textType="title" fontSize="24" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.1" verticalAlign="top">
+    <p>三项创新：把重复劳动交给工具，把判断留给财务</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="742" topLeftY="100" width="162" height="20">
+  <content textType="caption" fontSize="10.5" color="rgba(90,104,128,1)" fontFamily="Arial" textAlign="right" letterSpacing="1.2"><p>03 · 创新突破</p></content>
+</shape>
+<line startX="56" startY="152" endX="104" endY="152"><border color="rgba(3,52,170,1)" width="2"/></line>
+<line startX="348" startY="152" endX="396" endY="152"><border color="rgba(3,52,170,1)" width="2"/></line>
+<line startX="640" startY="152" endX="688" endY="152"><border color="rgba(3,52,170,1)" width="2"/></line>
+<shape type="text" topLeftX="56" topLeftY="162" width="264" height="36">
+  <content textType="body" fontSize="26" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left" verticalAlign="top"><p>01</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="200" width="264" height="26">
+  <content textType="body" fontSize="16" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>三年度账套数字化</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="232" width="264" height="146">
+  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.6">
+    <p>用飞书多维表格承载2024／2025／2026三套账：258个科目、877张凭证、3,798条分录统一编码；28个报表行项目由14类公式自动取数，2025年与源Excel一致。</p>
+  </content>
+</shape>
+<line startX="56" startY="388" endX="320" endY="388"><border color="rgba(214,224,240,1)" width="1"/></line>
+<shape type="text" topLeftX="56" topLeftY="396" width="264" height="38">
+  <content textType="body" fontSize="21" bold="true" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="top"><p>3年 × 258科目</p></content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="436" width="264" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(90,104,128,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>账套覆盖：2024—2026</p></content>
+</shape>
+<shape type="text" topLeftX="348" topLeftY="162" width="264" height="36">
+  <content textType="body" fontSize="26" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left" verticalAlign="top"><p>02</p></content>
+</shape>
+<shape type="text" topLeftX="348" topLeftY="200" width="264" height="26">
+  <content textType="body" fontSize="16" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>历史资料结构化</p></content>
+</shape>
+<shape type="text" topLeftX="348" topLeftY="232" width="264" height="146">
+  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.6">
+    <p>将218页2025 Journal PDF解析为可检索的Excel序时账：3,798条分录全部平衡，借贷各675,193,743.11泰铢；附注1—10与审计底稿28项明细零差异。</p>
+  </content>
+</shape>
+<line startX="348" startY="388" endX="612" endY="388"><border color="rgba(214,224,240,1)" width="1"/></line>
+<shape type="text" topLeftX="348" topLeftY="396" width="264" height="38">
+  <content textType="body" fontSize="21" bold="true" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="top"><p>218页 → 3,798条</p></content>
+</shape>
+<shape type="text" topLeftX="348" topLeftY="436" width="264" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(90,104,128,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>PDF序时账转为结构化数据</p></content>
+</shape>
+<shape type="text" topLeftX="640" topLeftY="162" width="264" height="36">
+  <content textType="body" fontSize="26" bold="true" color="rgba(3,52,170,1)" fontFamily="Arial" textAlign="left" verticalAlign="top"><p>03</p></content>
+</shape>
+<shape type="text" topLeftX="640" topLeftY="200" width="264" height="26">
+  <content textType="body" fontSize="16" bold="true" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>准则衔接架构</p></content>
+</shape>
+<shape type="text" topLeftX="640" topLeftY="232" width="264" height="146">
+  <content textType="body" fontSize="10.5" color="rgba(45,58,82,1)" fontFamily="Microsoft YaHei" textAlign="left" lineSpacing="multiple:1.6">
+    <p>设计“TFRS for NPAEs法定主账＋CAS调整层＋税务调整层”单账框架：115个在用编码100%映射，2027年并行试运行，2028年1月1日单账切换。</p>
+  </content>
+</shape>
+<line startX="640" startY="388" endX="904" endY="388"><border color="rgba(214,224,240,1)" width="1"/></line>
+<shape type="text" topLeftX="640" topLeftY="396" width="264" height="38">
+  <content textType="body" fontSize="21" bold="true" color="rgba(3,52,170,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="top"><p>1套账 / 2套准则</p></content>
+</shape>
+<shape type="text" topLeftX="640" topLeftY="436" width="264" height="18">
+  <content textType="caption" fontSize="9.5" color="rgba(90,104,128,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>法定账与集团口径并行</p></content>
+</shape>
+<shape type="rect" topLeftX="56" topLeftY="464" width="848" height="30">
+  <fill><fillColor color="rgba(232,240,255,1)"/></fill>
+</shape>
+<shape type="text" topLeftX="68" topLeftY="468" width="828" height="22">
+  <content textType="body" fontSize="10.5" color="rgba(10,26,74,1)" fontFamily="Microsoft YaHei" textAlign="left" verticalAlign="middle">
+    <p><span bold="true" color="rgba(3,52,170,1)">小改立改：</span>货代预扣税计算表随单上传｜纸质台账与亿方云资料迁入飞书｜公司域名邮箱统一对外收口。</p>
+  </content>
+</shape>
+<shape type="text" topLeftX="56" topLeftY="506" width="780" height="18">
+  <content textType="caption" fontSize="8.5" color="rgba(120,132,152,1)" fontFamily="Microsoft YaHei" textAlign="left"><p>注：TFRS for NPAEs为泰国非公共责任实体财务报告准则；CAS为中国企业会计准则。</p></content>
+</shape>
+<shape type="text" topLeftX="860" topLeftY="506" width="44" height="18">
+  <content textType="caption" fontSize="9" color="rgba(120,132,152,1)" fontFamily="Arial" textAlign="right"><p>10</p></content>
+</shape>

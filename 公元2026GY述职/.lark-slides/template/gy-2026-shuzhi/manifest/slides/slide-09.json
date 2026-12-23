@@ -1,0 +1,60 @@
+{
+  "slide_num": 9,
+  "role": "chapter",
+  "slide_id": "pMN",
+  "local_xml_path": "source-slides\\slide-09.xml",
+  "shell_shapes": [],
+  "content_shapes": [
+    {
+      "id": 3,
+      "type": "TEXT_BOX",
+      "left": 0.3757,
+      "top": 1.6838,
+      "width": 7.2975,
+      "height": 1.3111,
+      "text": "团队梯队建设管理人员配置、骨干培养与队伍稳定性"
+    },
+    {
+      "id": 5,
+      "type": "TEXT_BOX",
+      "left": 0.3757,
+      "top": 4.1753,
+      "width": 2.5576,
+      "height": 3.4486,
+      "text": "4"
+    }
+  ],
+  "available_regions": [
+    {
+      "left": 10.0,
+      "top": 0.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 10.0,
+      "top": 2.5,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 3.33,
+      "top": 5.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 6.67,
+      "top": 5.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 10.0,
+      "top": 5.0,
+      "width": 3.33,
+      "height": 2.5
+    }
+  ],
+  "images_used": []
+}

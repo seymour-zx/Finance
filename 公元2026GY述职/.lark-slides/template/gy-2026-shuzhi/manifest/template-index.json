@@ -1,0 +1,355 @@
+{
+  "ok": true,
+  "pptx": "template.pptx",
+  "canvas": {
+    "width_inch": 13.3333,
+    "height_inch": 7.5
+  },
+  "total_slides": 15,
+  "capability_level": "degraded",
+  "capabilities": {
+    "python_pptx": true,
+    "pypdfium2": true,
+    "pil": true,
+    "lxml": true,
+    "soffice": false
+  },
+  "overview": {
+    "ok": true,
+    "reason": "ok_via_screenshot",
+    "path": "thumbs/overview.jpg",
+    "paths": [
+      "thumbs/overview.jpg"
+    ],
+    "sharded": false,
+    "shard_count": 1
+  },
+  "lark": {
+    "template_imported": true,
+    "deck": {
+      "xml_presentation_id": "BBSfsyxaulHCsDdRtHQceot4nvd",
+      "url": "https://era.feishu.cn/slides/BBSfsyxaulHCsDdRtHQceot4nvd",
+      "first_page_slide_id": "pMm",
+      "first_page_state": "blank"
+    }
+  },
+  "visual_language": {
+    "primary_colors": [
+      "rgba(31, 35, 41, 1)",
+      "rgba(254, 254, 254, 1)",
+      "rgba(255, 255, 255, 1)",
+      "rgba(3, 52, 170, 1)",
+      "rgba(245, 248, 253, 1)",
+      "rgba(74, 116, 204, 1)"
+    ],
+    "fonts_declared": {
+      "major_latin": "微软雅黑",
+      "minor_latin": "微软雅黑",
+      "major_ea": "微软雅黑",
+      "minor_ea": "微软雅黑"
+    },
+    "fonts_used": [
+      {
+        "name": "思源黑体",
+        "count": 394
+      },
+      {
+        "name": "Arial",
+        "count": 282
+      },
+      {
+        "name": "Microsoft YaHei",
+        "count": 94
+      },
+      {
+        "name": "Source Han Sans CN Bold",
+        "count": 37
+      }
+    ]
+  },
+  "assets_local_files": [
+    {
+      "filename": "image1.png",
+      "size_bytes": 2407,
+      "local_path": "assets\\image1.png"
+    },
+    {
+      "filename": "image10.jpeg",
+      "size_bytes": 582466,
+      "local_path": "assets\\image10.jpeg"
+    },
+    {
+      "filename": "image2.png",
+      "size_bytes": 19968,
+      "local_path": "assets\\image2.png"
+    },
+    {
+      "filename": "image3.png",
+      "size_bytes": 207,
+      "local_path": "assets\\image3.png"
+    },
+    {
+      "filename": "image4.png",
+      "size_bytes": 548,
+      "local_path": "assets\\image4.png"
+    },
+    {
+      "filename": "image5.png",
+      "size_bytes": 21292,
+      "local_path": "assets\\image5.png"
+    },
+    {
+      "filename": "image6.png",
+      "size_bytes": 16331,
+      "local_path": "assets\\image6.png"
+    },
+    {
+      "filename": "image7.jpeg",
+      "size_bytes": 543164,
+      "local_path": "assets\\image7.jpeg"
+    },
+    {
+      "filename": "image8.jpeg",
+      "size_bytes": 726812,
+      "local_path": "assets\\image8.jpeg"
+    },
+    {
+      "filename": "image9.jpeg",
+      "size_bytes": 636928,
+      "local_path": "assets\\image9.jpeg"
+    }
+  ],
+  "assets_with_tokens": [
+    {
+      "file_token": "PtM2b5xq0oi5PSxH9SVcBGcWnvd",
+      "used_in_slide_num": [
+        1
+      ],
+      "source": "template"
+    },
+    {
+      "file_token": "NWeFbkctOodbQKxCUmKcmkwCn3S",
+      "used_in_slide_num": [
+        2
+      ],
+      "source": "template"
+    },
+    {
+      "file_token": "OoA8beRw2oNKcdxuXbWceTecncz",
+      "used_in_slide_num": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13
+      ],
+      "source": "template"
+    },
+    {
+      "file_token": "Z3pNbpkJYof37ixHhOAci51WnKd",
+      "used_in_slide_num": [
+        15
+      ],
+      "source": "template"
+    }
+  ],
+  "sample_placeholders": [],
+  "slides": [
+    {
+      "slide_num": 1,
+      "role": "cover",
+      "slide_id": "pMm",
+      "local_xml_path": "source-slides\\slide-01.xml",
+      "preview_text": "2026 年度管理干部述职报告（模板） / 单位/部门：＿＿＿＿＿＿        岗位：＿＿＿＿＿＿\n\n述职人：＿＿＿＿＿＿",
+      "images_used": [],
+      "shape_count": {
+        "shell": 1,
+        "content": 2
+      },
+      "content_skeleton_path": null
+    },
+    {
+      "slide_num": 2,
+      "role": "toc",
+      "slide_id": "pMP",
+      "local_xml_path": "source-slides\\slide-02.xml",
+      "preview_text": "目录 / CONTENTS / 01 / 年度指标达成情况 / 02 / 重点履职工作推进 / 03 / 创新突破成果展示 / 04 / 团队梯队建设管理 / 05 / 复盘反思次年规划 / 06 / 备案特色专项工作（可选）",
+      "images_used": [],
+      "shape_count": {
+        "shell": 7,
+        "content": 14
+      },
+      "content_skeleton_path": null
+    },
+    {
+      "slide_num": 3,
+      "role": "chapter",
+      "slide_id": "pMM",
+      "local_xml_path": "source-slides\\slide-03.xml",
+      "preview_text": "年度指标达成情况对照年初目标，用数据说明达成与差距 / 1",
+      "images_used": [],
+      "shape_count": {
+        "shell": 0,
+        "content": 2
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-03.content-skeleton.xml"
+    },
+    {
+      "slide_num": 4,
+      "role": "content",
+      "slide_id": "pMS",
+      "local_xml_path": "source-slides\\slide-04.xml",
+      "preview_text": "对照岗位评分维度，列核心经营 / 生产 / 职能 KPI，数据量化说明。 / 使用提示 / ·　指标名称、目标值、权重与岗位评分表保持一致，避免现场口径不一。\n·　达成率建议按「实际完成 / 年度目标」计算并保留一位小数；偏差原因区分客观因素与管理自身因素。\n·　佐证来源写明报表名称、系统模 / 年度指标达成情况",
+      "images_used": [],
+      "shape_count": {
+        "shell": 1,
+        "content": 6
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-04.content-skeleton.xml"
+    },
+    {
+      "slide_num": 5,
+      "role": "chapter",
+      "slide_id": "pMW",
+      "local_xml_path": "source-slides\\slide-05.xml",
+      "preview_text": "重点履职工作推进重点项目、质量安全合规与协同落地 / 2",
+      "images_used": [],
+      "shape_count": {
+        "shell": 0,
+        "content": 2
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-05.content-skeleton.xml"
+    },
+    {
+      "slide_num": 6,
+      "role": "content",
+      "slide_id": "pMR",
+      "local_xml_path": "source-slides\\slide-06.xml",
+      "preview_text": "三条主线写进展：每条给事实、给数据、给结果。 / 01 / 重点项目、督办事项\n落地成效 / 在此填写进展与结果 / 02 / 安全、质量、风控、合规\n闭环管理 / 在此填写进展与结果 / 03 / 成本管控、跨部门协同\n问题闭环处理 / 在此填写进展与结果 / 总经理可在此补充：经营判断、协同担当（个人能力模块） / 图片位｜重点项目现场、验收签批、督办台账截图 / 重点工作履职推进",
+      "images_used": [],
+      "shape_count": {
+        "shell": 10,
+        "content": 18
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-06.content-skeleton.xml"
+    },
+    {
+      "slide_num": 7,
+      "role": "chapter",
+      "slide_id": "pMr",
+      "local_xml_path": "source-slides\\slide-07.xml",
+      "preview_text": "创新突破成果展示降本增效、技改攻关与经验输出 / 3",
+      "images_used": [],
+      "shape_count": {
+        "shell": 0,
+        "content": 2
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-07.content-skeleton.xml"
+    },
+    {
+      "slide_num": 8,
+      "role": "content",
+      "slide_id": "pMu",
+      "local_xml_path": "source-slides\\slide-08.xml",
+      "preview_text": "成果要能复述、能量化、能复制。 / 01 / 工艺优化、降本增效、数字化技改成果 / 填写：改了什么、投了多少、省了多少 / 提效多少 / 02 / 历史遗留卡点问题化解 / 填写：问题背景、卡点环节、化解路径与最终结果 / 03 / 可复制的改善方案、标准、经验输出 / 填写：已固化的标准 / 作业指导书，推广到哪些单元 / 图片位｜成果照片\n或技改前后对比图表\n（可放 2 张：改造前 / 改造",
+      "images_used": [],
+      "shape_count": {
+        "shell": 8,
+        "content": 13
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-08.content-skeleton.xml"
+    },
+    {
+      "slide_num": 9,
+      "role": "chapter",
+      "slide_id": "pMN",
+      "local_xml_path": "source-slides\\slide-09.xml",
+      "preview_text": "团队梯队建设管理人员配置、骨干培养与队伍稳定性 / 4",
+      "images_used": [],
+      "shape_count": {
+        "shell": 0,
+        "content": 2
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-09.content-skeleton.xml"
+    },
+    {
+      "slide_num": 10,
+      "role": "content",
+      "slide_id": "pMo",
+      "local_xml_path": "source-slides\\slide-10.xml",
+      "preview_text": "队伍建设写清配置、培养、激励三条链的现状与动作。 / 01 / 人员配置、分工、人效分析、\n队伍稳定性 / 在此填写现状与动作 / 02 / 骨干保留、继任梯队、\n下属培养、技能提升 / 在此填写现状与动作 / 03 / 激励机制、班组氛围建设 / 在此填写现状与动作 / 可选补充 / ·　关键岗位继任者名单：岗位—现任—后备—到位时间\n·　近三年骨干流失率，及对应的保留措施与效果\n·　下属培养的",
+      "images_used": [],
+      "shape_count": {
+        "shell": 10,
+        "content": 18
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-10.content-skeleton.xml"
+    },
+    {
+      "slide_num": 11,
+      "role": "chapter",
+      "slide_id": "pMi",
+      "local_xml_path": "source-slides\\slide-11.xml",
+      "preview_text": "复盘反思次年规划反思短板根因，明确次年目标举措 / 5",
+      "images_used": [],
+      "shape_count": {
+        "shell": 0,
+        "content": 2
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-11.content-skeleton.xml"
+    },
+    {
+      "slide_num": 12,
+      "role": "content",
+      "slide_id": "pMl",
+      "local_xml_path": "source-slides\\slide-12.xml",
+      "preview_text": "复盘反思 / 01 / 未达成事项根因分析 / 区分客观因素与管理自身问题 / 02 / 已实施整改动作与效果 / 动作—责任人—完成时间—当前状态 / 03 / 现存短板与风险 / 对经营、队伍、合规的影响 / 次年规划举措 / 01 / 核心目标与关键指标 / 与短板一一对应，写明目标值 / 02 / 重点课题与里程碑节点 / 按季度排出关键节点 / 03 / 资源与人才配套 / 需要什么人、",
+      "images_used": [],
+      "shape_count": {
+        "shell": 15,
+        "content": 26
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-12.content-skeleton.xml"
+    },
+    {
+      "slide_num": 13,
+      "role": "chapter",
+      "slide_id": "pME",
+      "local_xml_path": "source-slides\\slide-13.xml",
+      "preview_text": "备案特色专项工作部门代表性专项，提前报备后计分 / 6",
+      "images_used": [],
+      "shape_count": {
+        "shell": 0,
+        "content": 2
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-13.content-skeleton.xml"
+    },
+    {
+      "slide_num": 14,
+      "role": "chapter",
+      "slide_id": "pMT",
+      "local_xml_path": "source-slides\\slide-14.xml",
+      "preview_text": "为本部门代表性特色工作，须提前报备，方可纳入评审计分。 / 备案信息 / 专项名称 / 立项时间 / 牵头人 / 参与人员 / 涉及单元 / 成果描述（做了什么、解决了什么问题、产生了什么效益） / 佐证材料 / 备案文件、成果照片、标准文件、效益测算。 / 本页为可选页：本部门无备案项时可整页删除，不影响其他章节。 / 备案特色专项工作",
+      "images_used": [],
+      "shape_count": {
+        "shell": 10,
+        "content": 16
+      },
+      "content_skeleton_path": "manifest\\content-skeletons\\slide-14.content-skeleton.xml"
+    },
+    {
+      "slide_num": 15,
+      "role": "ending",
+      "slide_id": "pMJ",
+      "local_xml_path": "source-slides\\slide-15.xml",
+      "preview_text": "",
+      "images_used": [],
+      "shape_count": {
+        "shell": 0,
+        "content": 0
+      },
+      "content_skeleton_path": null
+    }
+  ]
+}

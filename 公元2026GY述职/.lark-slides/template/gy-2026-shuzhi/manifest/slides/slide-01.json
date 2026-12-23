@@ -1,0 +1,64 @@
+{
+  "slide_num": 1,
+  "role": "cover",
+  "slide_id": "pMm",
+  "local_xml_path": "source-slides\\slide-01.xml",
+  "shell_shapes": [
+    {
+      "id": 6,
+      "type": "AUTO_SHAPE",
+      "left": 0.82,
+      "top": 3.6225,
+      "width": 1.1,
+      "height": 0.03,
+      "text": ""
+    }
+  ],
+  "content_shapes": [
+    {
+      "id": 5,
+      "type": "TEXT_BOX",
+      "left": 0.8201,
+      "top": 2.6201,
+      "width": 12.6389,
+      "height": 0.9083,
+      "text": "2026 年度管理干部述职报告（模板）"
+    },
+    {
+      "id": 7,
+      "type": "TEXT_BOX",
+      "left": 0.8201,
+      "top": 4.2201,
+      "width": 9.734,
+      "height": 0.9083,
+      "text": "单位/部门：＿＿＿＿＿＿        岗位：＿＿＿＿＿＿\n\n述职人：＿＿＿＿＿＿"
+    }
+  ],
+  "available_regions": [
+    {
+      "left": 0.0,
+      "top": 0.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 3.33,
+      "top": 0.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 6.67,
+      "top": 0.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 10.0,
+      "top": 0.0,
+      "width": 3.33,
+      "height": 2.5
+    }
+  ],
+  "images_used": []
+}

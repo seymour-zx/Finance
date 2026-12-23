@@ -1,0 +1,83 @@
+{
+  "slide_num": 15,
+  "role": "ending",
+  "slide_id": "pMJ",
+  "local_xml_path": "source-slides\\slide-15.xml",
+  "shell_shapes": [],
+  "content_shapes": [],
+  "available_regions": [
+    {
+      "left": 0.0,
+      "top": 0.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 3.33,
+      "top": 0.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 6.67,
+      "top": 0.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 10.0,
+      "top": 0.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 0.0,
+      "top": 2.5,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 3.33,
+      "top": 2.5,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 6.67,
+      "top": 2.5,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 10.0,
+      "top": 2.5,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 0.0,
+      "top": 5.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 3.33,
+      "top": 5.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 6.67,
+      "top": 5.0,
+      "width": 3.33,
+      "height": 2.5
+    },
+    {
+      "left": 10.0,
+      "top": 5.0,
+      "width": 3.33,
+      "height": 2.5
+    }
+  ],
+  "images_used": []
+}

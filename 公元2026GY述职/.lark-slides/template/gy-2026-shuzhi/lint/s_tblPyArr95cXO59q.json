@@ -1,0 +1,116 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "data": [
+      [
+        [
+          "AN TAI NEW MATERIAL（Thailand) CO.,LTD."
+        ],
+        980,
+        [
+          "未作废"
+        ],
+        [
+          "CGHTD152606002"
+        ],
+        14980,
+        [
+          "泰铢"
+        ],
+        [
+          "已关闭"
+        ],
+        [
+          "已审核"
+        ],
+        [
+          "启元新能源（泰国）有限公司"
+        ],
+        [
+          "标准采购合同"
+        ],
+        14000
+      ],
+      [
+        [
+          "AN TAI NEW MATERIAL（Thailand) CO.,LTD."
+        ],
+        546,
+        [
+          "未作废"
+        ],
+        [
+          "CGHT152507002"
+        ],
+        8346,
+        [
+          "泰铢"
+        ],
+        [
+          "已关闭"
+        ],
+        [
+          "已审核"
+        ],
+        [
+          "启元新能源（泰国）有限公司"
+        ],
+        [
+          "零星采购合同"
+        ],
+        7800
+      ]
+    ],
+    "field_id_list": [
+      "fldjZ39VZ6",
+      "fld3ihsOWW",
+      "fld4KmrkDF",
+      "fldcV4mR5Y",
+      "fldECPeiSd",
+      "fldgveDGwH",
+      "fldIm23vgb",
+      "fldjYsPc7U",
+      "fldM2k7UAH",
+      "fldvVSUv2J",
+      "fldZPzD3C7"
+    ],
+    "field_type_list": [
+      "select",
+      "number",
+      "select",
+      "select",
+      "number",
+      "select",
+      "select",
+      "select",
+      "select",
+      "select",
+      "number"
+    ],
+    "fields": [
+      "供应商",
+      "税额",
+      "作废状态",
+      "单据编号",
+      "总金额",
+      "结算币别",
+      "关闭状态",
+      "单据状态",
+      "采购组织",
+      "单据类型",
+      "金额"
+    ],
+    "has_more": true,
+    "query_context": {
+      "field_scope": "all_fields",
+      "record_scope": "all_records"
+    },
+    "record_id_list": [
+      "reczz28NagSzqr3J",
+      "reczz28NagSzqgf6"
+    ],
+    "rev": 94,
+    "timezone": "Asia/Shanghai"
+  }
+}

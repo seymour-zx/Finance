@@ -1,0 +1,619 @@
+{
+  "brand_assets": [
+    {
+      "type": "img",
+      "file_token": "OoA8beRw2oNKcdxuXbWceTecncz",
+      "used_in_pages": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13
+      ],
+      "bbox": {
+        "x": 0.0,
+        "y": 0.08,
+        "w": 960.0,
+        "h": 539.83
+      },
+      "area_ratio": 1.0,
+      "confidence": "high",
+      "note": "多页复用图 → Logo/水印/页脚候选"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "custom|fill=rgba(254,254,254,1)|w=14|h=9",
+      "shape_type": "custom",
+      "fill": "rgba(254, 254, 254, 1)",
+      "bbox_sample": {
+        "x": 67.78,
+        "y": 80.33,
+        "w": 14.12,
+        "h": 9.86
+      },
+      "used_in_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "confidence": "high",
+      "note": "14 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "custom|fill=rgba(254,254,254,1)|w=8|h=8",
+      "shape_type": "custom",
+      "fill": "rgba(254, 254, 254, 1)",
+      "bbox_sample": {
+        "x": 65.69,
+        "y": 75.31,
+        "w": 8.29,
+        "h": 8.58
+      },
+      "used_in_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "confidence": "high",
+      "note": "14 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "rect|fill=rgba(254,254,254,1)|w=12|h=2",
+      "shape_type": "rect",
+      "fill": "rgba(254, 254, 254, 1)",
+      "bbox_sample": {
+        "x": 89.06,
+        "y": 75.73,
+        "w": 12.8,
+        "h": 2.27
+      },
+      "used_in_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "confidence": "high",
+      "note": "14 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "custom|fill=rgba(254,254,254,1)|w=17|h=10",
+      "shape_type": "custom",
+      "fill": "rgba(254, 254, 254, 1)",
+      "bbox_sample": {
+        "x": 87.26,
+        "y": 80.0,
+        "w": 17.2,
+        "h": 10.14
+      },
+      "used_in_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "confidence": "high",
+      "note": "14 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "custom|fill=rgba(254,254,254,1)|w=20|h=30",
+      "shape_type": "custom",
+      "fill": "rgba(254, 254, 254, 1)",
+      "bbox_sample": {
+        "x": 52.33,
+        "y": 41.14,
+        "w": 20.61,
+        "h": 30.23
+      },
+      "used_in_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "confidence": "high",
+      "note": "14 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "custom|fill=rgba(254,254,254,1)|w=43|h=30",
+      "shape_type": "custom",
+      "fill": "rgba(254, 254, 254, 1)",
+      "bbox_sample": {
+        "x": 74.22,
+        "y": 41.09,
+        "w": 43.27,
+        "h": 30.23
+      },
+      "used_in_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "confidence": "high",
+      "note": "14 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "custom|fill=rgba(254,254,254,1)|w=6|h=6",
+      "shape_type": "custom",
+      "fill": "rgba(254, 254, 254, 1)",
+      "bbox_sample": {
+        "x": 116.35,
+        "y": 41.09,
+        "w": 6.97,
+        "h": 6.97
+      },
+      "used_in_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "confidence": "high",
+      "note": "14 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "custom|fill=rgba(254,254,254,1)|w=7|h=7",
+      "shape_type": "custom",
+      "fill": "rgba(254, 254, 254, 1)",
+      "bbox_sample": {
+        "x": 116.26,
+        "y": 41.04,
+        "w": 7.06,
+        "h": 7.06
+      },
+      "used_in_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "confidence": "high",
+      "note": "14 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "rect|fill=linear-gradient(90deg,rgba(19,41,153,1)0%,rgba(19,41,153,1)25%,rgba(4,64,178,1)53%,rgba(1,71,185,1)100%)|w=960|h=76",
+      "shape_type": "rect",
+      "fill": "linear-gradient(90deg,rgba(19, 41, 153, 1) 0%,rgba(19, 41, 153, 1) 25%,rgba(4, 64, 178, 1) 53%,rgba(1, 71, 185, 1) 100%)",
+      "bbox_sample": {
+        "x": 0.0,
+        "y": 0.0,
+        "w": 960.0,
+        "h": 76.4
+      },
+      "used_in_pages": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "confidence": "high",
+      "note": "6 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "line|fill=|w=804|h=1",
+      "shape_type": "line",
+      "fill": "",
+      "bbox_sample": {
+        "x": 128.25,
+        "y": 60.25,
+        "w": 804.75,
+        "h": 1.0
+      },
+      "used_in_pages": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "confidence": "high",
+      "note": "6 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "line|fill=|w=26|h=1",
+      "shape_type": "line",
+      "fill": "",
+      "bbox_sample": {
+        "x": 26.05,
+        "y": 60.25,
+        "w": 26.9,
+        "h": 1.0
+      },
+      "used_in_pages": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "confidence": "high",
+      "note": "6 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    },
+    {
+      "type": "shape",
+      "shape_signature": "rect|fill=|w=346|h=32",
+      "shape_type": "rect",
+      "fill": "",
+      "bbox_sample": {
+        "x": 577.65,
+        "y": 20.95,
+        "w": 346.5,
+        "h": 32.05
+      },
+      "used_in_pages": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "confidence": "high",
+      "note": "6 页出现同 signature → 品牌骨架 shape 候选（页眉/页脚条/角标）"
+    }
+  ],
+  "visual_language": {
+    "primary_colors": [
+      "rgba(31, 35, 41, 1)",
+      "rgba(254, 254, 254, 1)",
+      "rgba(255, 255, 255, 1)",
+      "rgba(3, 52, 170, 1)",
+      "rgba(245, 248, 253, 1)",
+      "rgba(74, 116, 204, 1)"
+    ],
+    "primary_colors_with_count": [
+      {
+        "color": "rgba(31, 35, 41, 1)",
+        "count": 358
+      },
+      {
+        "color": "rgba(254, 254, 254, 1)",
+        "count": 126
+      },
+      {
+        "color": "rgba(255, 255, 255, 1)",
+        "count": 98
+      },
+      {
+        "color": "rgba(3, 52, 170, 1)",
+        "count": 17
+      },
+      {
+        "color": "rgba(245, 248, 253, 1)",
+        "count": 13
+      },
+      {
+        "color": "rgba(74, 116, 204, 1)",
+        "count": 6
+      }
+    ],
+    "fonts": [
+      {
+        "name": "思源黑体",
+        "count": 394
+      },
+      {
+        "name": "Arial",
+        "count": 282
+      },
+      {
+        "name": "Microsoft YaHei",
+        "count": 94
+      },
+      {
+        "name": "Source Han Sans CN Bold",
+        "count": 37
+      }
+    ],
+    "shape_type_distribution": [
+      {
+        "type": "custom",
+        "count": 178
+      },
+      {
+        "type": "text",
+        "count": 99
+      },
+      {
+        "type": "rect",
+        "count": 68
+      },
+      {
+        "type": "line",
+        "count": 50
+      },
+      {
+        "type": "round-rect",
+        "count": 13
+      }
+    ],
+    "decorative_shape_types": [
+      {
+        "type": "custom",
+        "count": 178
+      },
+      {
+        "type": "rect",
+        "count": 68
+      },
+      {
+        "type": "line",
+        "count": 50
+      },
+      {
+        "type": "round-rect",
+        "count": 13
+      }
+    ]
+  },
+  "layout_skeleton": {
+    "by_role": {
+      "cover": {
+        "sample_slide_num": 1,
+        "slides": [
+          1
+        ],
+        "shell_shape_count": 1,
+        "content_shape_count": 2,
+        "wide_bars_hint": [
+          {
+            "id": 5,
+            "type": "TEXT_BOX",
+            "bbox": {
+              "x": 0.8201,
+              "y": 2.6201,
+              "w": 12.6389,
+              "h": 0.9083
+            },
+            "position_hint": "middle"
+          },
+          {
+            "id": 7,
+            "type": "TEXT_BOX",
+            "bbox": {
+              "x": 0.8201,
+              "y": 4.2201,
+              "w": 9.734,
+              "h": 0.9083
+            },
+            "position_hint": "middle"
+          }
+        ],
+        "note": "role=cover 共 1 页；MainAgent 需 Read source-slides/slide-01.xml 印证骨架"
+      },
+      "toc": {
+        "sample_slide_num": 2,
+        "slides": [
+          2
+        ],
+        "shell_shape_count": 7,
+        "content_shape_count": 14,
+        "wide_bars_hint": [],
+        "note": "role=toc 共 1 页；MainAgent 需 Read source-slides/slide-02.xml 印证骨架"
+      },
+      "chapter": {
+        "sample_slide_num": 3,
+        "slides": [
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          14
+        ],
+        "shell_shape_count": 0,
+        "content_shape_count": 2,
+        "wide_bars_hint": [],
+        "note": "role=chapter 共 7 页；MainAgent 需 Read source-slides/slide-03.xml 印证骨架"
+      },
+      "content": {
+        "sample_slide_num": 4,
+        "slides": [
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "shell_shape_count": 1,
+        "content_shape_count": 6,
+        "wide_bars_hint": [
+          {
+            "id": 4,
+            "type": "TEXT_BOX",
+            "bbox": {
+              "x": 0.62,
+              "y": 1.3,
+              "w": 12.09,
+              "h": 0.2819
+            },
+            "position_hint": "top"
+          },
+          {
+            "id": 8,
+            "type": "TEXT_BOX",
+            "bbox": {
+              "x": 0.86,
+              "y": 5.2,
+              "w": 11.65,
+              "h": 0.24
+            },
+            "position_hint": "middle"
+          },
+          {
+            "id": 9,
+            "type": "TEXT_BOX",
+            "bbox": {
+              "x": 0.86,
+              "y": 5.5,
+              "w": 11.65,
+              "h": 1.1438
+            },
+            "position_hint": "bottom"
+          }
+        ],
+        "note": "role=content 共 5 页；MainAgent 需 Read source-slides/slide-04.xml 印证骨架"
+      },
+      "ending": {
+        "sample_slide_num": 15,
+        "slides": [
+          15
+        ],
+        "shell_shape_count": 0,
+        "content_shape_count": 0,
+        "wide_bars_hint": [],
+        "note": "role=ending 共 1 页；MainAgent 需 Read source-slides/slide-15.xml 印证骨架"
+      }
+    }
+  },
+  "placeholder_images_candidates": [
+    {
+      "slide_num": 1,
+      "file_token": "PtM2b5xq0oi5PSxH9SVcBGcWnvd",
+      "bbox": {
+        "x": -0.15,
+        "y": 0.0,
+        "w": 960.15,
+        "h": 539.92
+      },
+      "area_ratio": 1.0,
+      "note": "single-page use + 面积 > 20%，很可能是内容示意图（切题就换、不切题删）"
+    },
+    {
+      "slide_num": 2,
+      "file_token": "NWeFbkctOodbQKxCUmKcmkwCn3S",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.08,
+        "w": 960.0,
+        "h": 539.83
+      },
+      "area_ratio": 1.0,
+      "note": "single-page use + 面积 > 20%，很可能是内容示意图（切题就换、不切题删）"
+    },
+    {
+      "slide_num": 15,
+      "file_token": "Z3pNbpkJYof37ixHhOAci51WnKd",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.08,
+        "w": 960.0,
+        "h": 539.83
+      },
+      "area_ratio": 1.0,
+      "note": "single-page use + 面积 > 20%，很可能是内容示意图（切题就换、不切题删）"
+    }
+  ],
+  "sample_texts_hits": [],
+  "meta": {
+    "note": "启发式初步候选。MainAgent Step 2 需要 Read source-slides + thumbs/overview.jpg 补充与订正，最终产物落到 manifest/template-taxonomy.md。",
+    "canvas_inch": {
+      "w": 13.3333,
+      "h": 7.5
+    },
+    "canvas_sxsd_pt": {
+      "w": 960.0,
+      "h": 540.0
+    },
+    "scanned_slides": 15
+  }
+}
