@@ -1,0 +1,41 @@
+{
+  "base_token": "W0K4bC6vAaS07GsEK1vc8CRan0b",
+  "base_url": "https://era.feishu.cn/base/W0K4bC6vAaS07GsEK1vc8CRan0b",
+  "tables": {
+    "银行账户": "tblkIUs4ZI8d0VlY",
+    "资金流水台账": "tbl1JZ5RBGiycQfd",
+    "月度资金计划与执行": "tblTHCFvYPkiCRrz",
+    "收付款计划": "tblRq2xeoI2RA0EH",
+    "银行授信与融资": "tbld6mEQm9ze5aas",
+    "远期结售汇台账": "tbllseZPrlFNRr1L"
+  },
+  "acct_ids": [
+    "reczz28pIwaABsB0",
+    "reczz28pIwaAC5Tb",
+    "reczz28pIwaAD081",
+    "reczz28pIwaABhAU",
+    "reczz28pIwaABaaZ",
+    "reczz28pIwaACAW3"
+  ],
+  "done": [
+    "资金流水台账",
+    "月度资金计划与执行",
+    "收付款计划",
+    "银行授信与融资",
+    "远期结售汇台账"
+  ],
+  "views": {
+    "kanban": "vewIxdk70u",
+    "calendar": "vewENdz46d"
+  },
+  "dashboard_id": "blkMpNyT6JlyzRri",
+  "blocks": {
+    "本月收入（折泰铢）": "chtcnnS0Ti56VBcgOTJT0FxEDuf",
+    "本月支出（折泰铢）": "chtcn0mkGxVISIMm06i67uhxxgf",
+    "待执行付款": "chtcnThvXP09Wtq9PxAesLjBa5f",
+    "可用授信额度": "chtcnSjMxaTA2u3CJ17xFxVERof",
+    "本月支出结构": "chtcn6O2SPaijhJYRTM7CgYtO4e",
+    "近三月资金收支（折泰铢）": "chtcnrpKOF2ArCtsS8DBO8Bd2jf",
+    "收付款计划明细": "chtcnDXlhBhdMvCRDhn9CZOCs3e"
+  }
+}
