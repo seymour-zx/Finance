@@ -5,9 +5,7 @@
     "银行账户": "tblkIUs4ZI8d0VlY",
     "资金流水台账": "tbl1JZ5RBGiycQfd",
     "月度资金计划与执行": "tblTHCFvYPkiCRrz",
-    "收付款计划": "tblRq2xeoI2RA0EH",
-    "银行授信与融资": "tbld6mEQm9ze5aas",
-    "远期结售汇台账": "tbllseZPrlFNRr1L"
+    "收付款计划": "tblRq2xeoI2RA0EH"
   },
   "acct_ids": [
     "reczz28pIwaABsB0",
@@ -33,9 +31,12 @@
     "本月收入（折泰铢）": "chtcnnS0Ti56VBcgOTJT0FxEDuf",
     "本月支出（折泰铢）": "chtcn0mkGxVISIMm06i67uhxxgf",
     "待执行付款": "chtcnThvXP09Wtq9PxAesLjBa5f",
-    "可用授信额度": "chtcnSjMxaTA2u3CJ17xFxVERof",
     "本月支出结构": "chtcn6O2SPaijhJYRTM7CgYtO4e",
-    "近三月资金收支（折泰铢）": "chtcnrpKOF2ArCtsS8DBO8Bd2jf",
-    "收付款计划明细": "chtcnDXlhBhdMvCRDhn9CZOCs3e"
-  }
+    "收付款计划明细": "chtcnDXlhBhdMvCRDhn9CZOCs3e",
+    "逾期未收款": "chtcnSjMxaTA2u3CJ17xFxVERof",
+    "近三月资金净额（折泰铢）": "chtcnrpKOF2ArCtsS8DBO8Bd2jf"
+  },
+  "flow_fields_added": true,
+  "cashfx_fields": true,
+  "old_fields_deleted": true
 }
