@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-24",
+  "operation": "v2_to_v3_merge_cn_policy_ledger",
+  "base": "D:/Universal Space/Finance/04_财务账套/GY_泰国子公司财务账套_2025_v2_20261221.xlsx",
+  "output": "D:/Universal Space/Finance/04_财务账套/GY_泰国子公司财务账套_2025_v3_20261224.xlsx",
+  "rollback_anchors": [
+    "D:/Universal Space/Finance/98_备份/备份_GY_泰国子公司财务账套_2025_v2_20261221_并入中国政策账前_20261224.xlsx",
+    "D:/Universal Space/Finance/98_备份/备份_并入v3后_GY_泰账至中账调整桥表_2025_v1_20261224.xlsx"
+  ],
+  "bridge_sheets_absorbed": {
+    "使用说明": "中账_桥接说明",
+    "参数与汇率": "中账_参数与汇率",
+    "TB科目映射": "中账_TB科目映射",
+    "TB余额对照": "中账_TB余额对照",
+    "准则差异": "中账_准则差异",
+    "汇率折算": "中账_汇率折算",
+    "期间差异": "中账_期间差异",
+    "不可抵扣进项转出": "中账_不可抵扣进项转出",
+    "勾稽校验": "中账_勾稽校验"
+  },
+  "cn_report_sheets_absorbed": {
+    "资产负债表": "中账_资产负债表",
+    "利润表": "中账_利润表",
+    "现金流量表": "中账_现金流量表"
+  },
+  "original_16_untouched": true,
+  "formula_replacements": "桥表5目标表名+中账三表2目标表名，全部同步加「中账_」前缀"
+}
