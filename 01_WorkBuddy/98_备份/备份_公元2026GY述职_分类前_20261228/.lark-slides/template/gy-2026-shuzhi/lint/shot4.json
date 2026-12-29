@@ -1,0 +1,17 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "output_dir": "lint\\screenshots",
+    "screenshots": [
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p001_pMm_3.jpg",
+        "size": 222765,
+        "slide_id": "pMm",
+        "slide_number": 1
+      }
+    ],
+    "xml_presentation_id": "BBSfsyxaulHCsDdRtHQceot4nvd"
+  }
+}

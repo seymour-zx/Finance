@@ -1,0 +1,52 @@
+﻿{
+  "name": "起始日期",
+  "type": "formula"
+}
+{
+  "name": "汇率 ¥",
+  "type": "number"
+}
+{
+  "name": "灯具产值",
+  "type": "lookup"
+}
+{
+  "name": "灯具数量",
+  "type": "lookup"
+}
+{
+  "name": "泰铢",
+  "type": "formula"
+}
+{
+  "name": "文本",
+  "type": "text"
+}
+{
+  "name": "年",
+  "type": "select"
+}
+{
+  "name": "日期检查是否重复",
+  "type": "lookup"
+}
+{
+  "name": "终止日期",
+  "type": "formula"
+}
+{
+  "name": "月",
+  "type": "select"
+}
+{
+  "name": "美元（万）",
+  "type": "formula"
+}
+{
+  "name": "汇率 ฿",
+  "type": "number"
+}
+{
+  "name": "人民币",
+  "type": "formula"
+}

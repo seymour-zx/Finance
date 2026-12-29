@@ -1,0 +1,44 @@
+﻿{
+  "name": "税额",
+  "type": "number"
+}
+{
+  "name": "作废状态",
+  "type": "select"
+}
+{
+  "name": "单据状态",
+  "type": "select"
+}
+{
+  "name": "供应商",
+  "type": "select"
+}
+{
+  "name": "采购组织",
+  "type": "select"
+}
+{
+  "name": "总金额",
+  "type": "number"
+}
+{
+  "name": "结算币别",
+  "type": "select"
+}
+{
+  "name": "关闭状态",
+  "type": "select"
+}
+{
+  "name": "金额",
+  "type": "number"
+}
+{
+  "name": "单据类型",
+  "type": "select"
+}
+{
+  "name": "单据编号",
+  "type": "select"
+}

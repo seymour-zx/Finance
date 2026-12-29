@@ -1,0 +1,75 @@
+{
+  "slide_num": 4,
+  "role": "content",
+  "slide_id": "pMS",
+  "local_xml_path": "source-slides\\slide-04.xml",
+  "shell_shapes": [
+    {
+      "id": 7,
+      "type": "AUTO_SHAPE",
+      "left": 0.62,
+      "top": 5.06,
+      "width": 0.045,
+      "height": 1.6,
+      "text": ""
+    }
+  ],
+  "content_shapes": [
+    {
+      "id": 4,
+      "type": "TEXT_BOX",
+      "left": 0.62,
+      "top": 1.3,
+      "width": 12.09,
+      "height": 0.2819,
+      "text": "对照岗位评分维度，列核心经营 / 生产 / 职能 KPI，数据量化说明。"
+    },
+    {
+      "id": 5,
+      "type": "TABLE",
+      "left": 0.62,
+      "top": 1.78,
+      "width": 12.09,
+      "height": 3.17,
+      "text": ""
+    },
+    {
+      "id": 6,
+      "type": "AUTO_SHAPE",
+      "left": 0.62,
+      "top": 5.06,
+      "width": 12.09,
+      "height": 1.6,
+      "text": ""
+    },
+    {
+      "id": 8,
+      "type": "TEXT_BOX",
+      "left": 0.86,
+      "top": 5.2,
+      "width": 11.65,
+      "height": 0.24,
+      "text": "使用提示"
+    },
+    {
+      "id": 9,
+      "type": "TEXT_BOX",
+      "left": 0.86,
+      "top": 5.5,
+      "width": 11.65,
+      "height": 1.1438,
+      "text": "·　指标名称、目标值、权重与岗位评分表保持一致，避免现场口径不一。\n·　达成率建议按「实际完成 / 年度目标」计算并保留一位小数；偏差原因区分客观因素与管理自身因素。\n·　佐证来源写明报表名称、系统模"
+    },
+    {
+      "id": 10,
+      "type": "AUTO_SHAPE",
+      "left": 8.0229,
+      "top": 0.291,
+      "width": 4.8125,
+      "height": 0.4451,
+      "text": "年度指标达成情况"
+    }
+  ],
+  "available_regions": [],
+  "images_used": []
+}

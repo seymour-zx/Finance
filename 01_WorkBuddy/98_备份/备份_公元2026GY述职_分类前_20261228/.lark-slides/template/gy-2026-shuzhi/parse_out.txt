@@ -1,0 +1,56 @@
+﻿{
+  "ok": true,
+  "template_index_path": "manifest/template-index.json",
+  "slides_detail_dir": "manifest/slides/",
+  "theme_path": "manifest/theme.json",
+  "decorations_path": "manifest/decorations.json",
+  "taxonomy_candidates_path": "manifest/taxonomy-candidates.json",
+  "total_slides": 15,
+  "canvas": {
+    "width_inch": 13.3333,
+    "height_inch": 7.5
+  },
+  "assets_count": 10,
+  "decorations_count": 309,
+  "taxonomy_summary": {
+    "brand_assets_count": 13,
+    "placeholder_images_candidates_count": 3,
+    "sample_texts_hits_count": 0,
+    "primary_colors_top3": [
+      "rgba(31, 35, 41, 1)",
+      "rgba(254, 254, 254, 1)",
+      "rgba(255, 255, 255, 1)"
+    ]
+  },
+  "capability_level": "degraded",
+  "capabilities": {
+    "python_pptx": true,
+    "pypdfium2": true,
+    "pil": true,
+    "lxml": true,
+    "soffice": false
+  },
+  "overview": {
+    "ok": true,
+    "reason": "ok_via_screenshot",
+    "path": "thumbs/overview.jpg",
+    "paths": [
+      "thumbs/overview.jpg"
+    ],
+    "sharded": false,
+    "shard_count": 1
+  },
+  "sample_placeholders_count": 0,
+  "lark": {
+    "template_imported": true,
+    "deck": {
+      "xml_presentation_id": "BBSfsyxaulHCsDdRtHQceot4nvd",
+      "url": "https://era.feishu.cn/slides/BBSfsyxaulHCsDdRtHQceot4nvd",
+      "first_page_slide_id": "pMm",
+      "first_page_state": "blank"
+    }
+  },
+  "install_hints": [
+    "soffice/libreoffice 缺失（macOS: `brew install libreoffice`；Ubuntu: `apt install libreoffice`；Win: 官网下载后加入 PATH）——本地联图无法生成；若 lark-cli + Pillow 可用会走 screenshot 云端联图兜底，仅 lark-cli 可用则走 drive +export pdf 兜底"
+  ]
+}

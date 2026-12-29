@@ -1,0 +1,102 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "data": [
+      [
+        null,
+        6.67,
+        "0",
+        "45688",
+        "0",
+        "0",
+        "1",
+        [
+          "2025"
+        ],
+        "0",
+        "45658",
+        33.72,
+        "0",
+        [
+          "01"
+        ]
+      ],
+      [
+        null,
+        6.67,
+        "0",
+        "45716",
+        "0",
+        "0",
+        "1",
+        [
+          "2025"
+        ],
+        "0",
+        "45689",
+        33.72,
+        "0",
+        [
+          "02"
+        ]
+      ]
+    ],
+    "field_id_list": [
+      "fldEY38BmJ",
+      "fld1MjonuA",
+      "fld3VpDNr2",
+      "fld5dYj3fC",
+      "fld82q9bvX",
+      "flddZds7sw",
+      "fldfYZxo2U",
+      "fldjUfm3hy",
+      "fldSFb1cJa",
+      "fldTBTNZVx",
+      "fldvb3z3iT",
+      "fldyZjPBti",
+      "fldzlx6Clx"
+    ],
+    "field_type_list": [
+      "text",
+      "number",
+      "formula",
+      "formula",
+      "formula",
+      "lookup",
+      "lookup",
+      "select",
+      "formula",
+      "formula",
+      "number",
+      "lookup",
+      "select"
+    ],
+    "fields": [
+      "文本",
+      "汇率 ¥",
+      "人民币",
+      "终止日期",
+      "美元（万）",
+      "灯具数量",
+      "日期检查是否重复",
+      "年",
+      "泰铢",
+      "起始日期",
+      "汇率 ฿",
+      "灯具产值",
+      "月"
+    ],
+    "has_more": true,
+    "query_context": {
+      "field_scope": "all_fields",
+      "record_scope": "all_records"
+    },
+    "record_id_list": [
+      "reczz28SLyXqjmGC",
+      "reczz28SLyZlOTyu"
+    ],
+    "rev": 21,
+    "timezone": "Asia/Shanghai"
+  }
+}

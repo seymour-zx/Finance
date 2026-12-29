@@ -1,0 +1,52 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "output_dir": "lint\\screenshots",
+    "screenshots": [
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p004_pMa_6.jpg",
+        "size": 201930,
+        "slide_id": "pMa",
+        "slide_number": 4
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p007_pMq_3.jpg",
+        "size": 197994,
+        "slide_id": "pMq",
+        "slide_number": 7
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p008_pMg_3.jpg",
+        "size": 166296,
+        "slide_id": "pMg",
+        "slide_number": 8
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p010_pMZ_2.jpg",
+        "size": 191783,
+        "slide_id": "pMZ",
+        "slide_number": 10
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p013_pMY_2.jpg",
+        "size": 194868,
+        "slide_id": "pMY",
+        "slide_number": 13
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p015_pMy_2.jpg",
+        "size": 187374,
+        "slide_id": "pMy",
+        "slide_number": 15
+      }
+    ],
+    "xml_presentation_id": "BBSfsyxaulHCsDdRtHQceot4nvd"
+  }
+}

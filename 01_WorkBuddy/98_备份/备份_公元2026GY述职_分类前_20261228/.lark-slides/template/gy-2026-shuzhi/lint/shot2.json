@@ -1,0 +1,59 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "output_dir": "lint\\screenshots",
+    "screenshots": [
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p007_pMq.jpg",
+        "size": 197888,
+        "slide_id": "pMq",
+        "slide_number": 7
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p008_pMg.jpg",
+        "size": 160050,
+        "slide_id": "pMg",
+        "slide_number": 8
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p010_pMZ.jpg",
+        "size": 190016,
+        "slide_id": "pMZ",
+        "slide_number": 10
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p011_pMb.jpg",
+        "size": 198946,
+        "slide_id": "pMb",
+        "slide_number": 11
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p013_pMY.jpg",
+        "size": 180173,
+        "slide_id": "pMY",
+        "slide_number": 13
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p015_pMy.jpg",
+        "size": 180371,
+        "slide_id": "pMy",
+        "slide_number": 15
+      },
+      {
+        "format": "jpeg",
+        "path": "D:\\Universal Space\\Finance\\公元2026GY述职\\.lark-slides\\template\\gy-2026-shuzhi\\lint\\screenshots\\BBSfsyxaulHCsDdRtHQceot4nvd_p016_pMe.jpg",
+        "size": 170537,
+        "slide_id": "pMe",
+        "slide_number": 16
+      }
+    ],
+    "xml_presentation_id": "BBSfsyxaulHCsDdRtHQceot4nvd"
+  }
+}

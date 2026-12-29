@@ -1,0 +1,35 @@
+[
+  {
+    "file_token": "PtM2b5xq0oi5PSxH9SVcBGcWnvd",
+    "used_in_slide_num": [
+      1
+    ],
+    "source": "template"
+  },
+  {
+    "file_token": "NWeFbkctOodbQKxCUmKcmkwCn3S",
+    "used_in_slide_num": [
+      2
+    ],
+    "source": "template"
+  },
+  {
+    "file_token": "OoA8beRw2oNKcdxuXbWceTecncz",
+    "used_in_slide_num": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+    ],
+    "source": "template"
+  },
+  {
+    "file_token": "Z3pNbpkJYof37ixHhOAci51WnKd",
+    "used_in_slide_num": [
+      15
+    ],
+    "source": "template"
+  }
+]
